@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qjmotor.internation.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="@string/mine_editTitle" app:right_text="@string/save" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/avatar" android:layout_width="188.0dp" android:layout_height="188.0dp" android:layout_marginTop="40.0dp" android:src="@drawable/ic_avatar_default" />
+    <TextView android:textSize="@dimen/font_small" android:layout_gravity="center_horizontal" android:id="@id/edit_avatar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/mine_change_header_photo" />
+    <EditText android:textSize="24.0sp" android:textColor="@color/font_regular" android:textColorHint="@color/edit_hint" android:gravity="center" android:id="@id/edit_nickname" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:hint="@string/please_input_nickname" android:lines="1" android:inputType="text" android:layout_marginHorizontal="30.0dp" android:paddingVertical="12.0dp" />
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginHorizontal="30.0dp" />
+</LinearLayout>

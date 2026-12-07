@@ -1,0 +1,22 @@
+.class public final Lcom/google/android/libraries/navigation/internal/eo/c;
+.super Ljava/lang/Object;
+.source "PG"
+
+# interfaces
+.implements Lcom/google/android/libraries/navigation/internal/ig/a;
+
+
+# instance fields
+.field public final a:Z
+
+
+# direct methods
+.method public constructor <init>(Z)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p1, p0, Lcom/google/android/libraries/navigation/internal/eo/c;->a:Z
+
+    return-void
+.end method

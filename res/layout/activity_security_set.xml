@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qjmotor.internation.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="@string/security_set" />
+    <com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/_1c1c1f" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+        <com.qjmotor.internation.widget.ComOptionView android:id="@id/shake" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_title_text="@string/car_shake" app:line_gone="true" />
+        <include android:id="@id/line" android:visibility="gone" layout="@layout/com_line_margin" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_theft" android:visibility="gone" android:layout_width="match_parent" android:layout_height="60.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+            <TextView android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/theft_motor" />
+            <ImageView android:id="@id/image_theft_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_marginStart="4.0dp" app:tint="@color/font_bold" />
+            <View android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <com.qjmotor.internation.widget.LoadingSwitchView android:layout_gravity="center" android:id="@id/loadingSwitch" android:layout_width="40.0dp" android:layout_height="24.0dp" app:loading_color="#333333" app:loading_size="12.0dp" app:loading_src="@null" app:thumb_color="@color/white" app:track_off_color="@color/font_light" app:track_on_color="@color/checkbox_checked_solid" />
+        </LinearLayout>
+        <TextView android:textColor="@color/font_medium" android:id="@id/text_theft_tip" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/activity_vertical_margin" android:text="@string/theft_motor_offline" android:lineSpacingMultiplier="1.2" android:layout_marginHorizontal="@dimen/activity_horizontal_margin" />
+    </com.motor.utillibrary.widget.CustomLinearLayout>
+</LinearLayout>

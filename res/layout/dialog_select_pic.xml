@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:bgColor="@color/dialog_bg" app:cornerRadius="8.0dp" app:cornerType="rounderTopAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.motor.utillibrary.widget.CustomTextView android:textColor="@color/white" android:gravity="center" android:id="@id/dialog_select_pic_camera" android:layout_width="match_parent" android:layout_height="48.0dp" android:text="@string/upload_take" app:bgColor="@color/dialog_bg" app:cornerRadius="8.0dp" app:cornerType="rounderTopAll" />
+        <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/dialog_select_pic_album" android:layout_width="match_parent" android:layout_height="48.0dp" android:text="@string/upload_pic" />
+        <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="8.0dp" />
+        <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/dialog_select_pic_cancel" android:layout_width="match_parent" android:layout_height="48.0dp" android:text="@string/cancel" />
+    </LinearLayout>
+</com.motor.utillibrary.widget.CustomLinearLayout>

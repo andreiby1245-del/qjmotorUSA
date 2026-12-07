@@ -1,0 +1,114 @@
+.class final Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap$KeyIterator;
+.super Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap$MapIterator;
+.source "Object2IntOpenHashMap.java"
+
+# interfaces
+.implements Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x12
+    name = "KeyIterator"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap<",
+        "TK;>.MapIterator<",
+        "Ljava/util/function/Consumer<",
+        "-TK;>;>;",
+        "Lit/unimi/dsi/fastutil/objects/ObjectIterator<",
+        "TK;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;
+
+
+# direct methods
+.method public constructor <init>(Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;)V
+    .locals 1
+
+    .line 1098
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap$KeyIterator;->this$0:Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;
+
+    const/4 v0, 0x0
+
+    .line 1099
+    invoke-direct {p0, p1, v0}, Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap$MapIterator;-><init>(Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap$1;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method bridge synthetic acceptOnIndex(Ljava/lang/Object;I)V
+    .locals 0
+
+    .line 1097
+    check-cast p1, Ljava/util/function/Consumer;
+
+    invoke-virtual {p0, p1, p2}, Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap$KeyIterator;->acceptOnIndex(Ljava/util/function/Consumer;I)V
+
+    return-void
+.end method
+
+.method final acceptOnIndex(Ljava/util/function/Consumer;I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/function/Consumer<",
+            "-TK;>;I)V"
+        }
+    .end annotation
+
+    .line 1107
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap$KeyIterator;->this$0:Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;
+
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;->key:[Ljava/lang/Object;
+
+    aget-object p0, p0, p2
+
+    invoke-interface {p1, p0}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public bridge synthetic forEachRemaining(Ljava/util/function/Consumer;)V
+    .locals 0
+
+    .line 1097
+    invoke-super {p0, p1}, Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap$MapIterator;->forEachRemaining(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public next()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TK;"
+        }
+    .end annotation
+
+    .line 1112
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap$KeyIterator;->this$0:Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap;->key:[Ljava/lang/Object;
+
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/objects/Object2IntOpenHashMap$KeyIterator;->nextEntry()I
+
+    move-result p0
+
+    aget-object p0, v0, p0
+
+    return-object p0
+.end method

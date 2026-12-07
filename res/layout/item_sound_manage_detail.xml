@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="105.0dp" android:layout_height="68.0dp">
+        <ImageView android:id="@id/item_sound_manage_detail_image" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/item_sound_manage_detail_choose" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:src="@null" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/item_sound_manage_detail_lottie" android:visibility="gone" android:layout_width="18.0dp" android:layout_height="12.0dp" android:layout_centerInParent="true" app:lottie_autoPlay="false" app:lottie_fileName="sound_manage_playing.json" app:lottie_loop="true" />
+    </RelativeLayout>
+    <TextView android:textColor="@color/font_light" android:layout_gravity="center_horizontal" android:id="@id/item_sound_manage_detail_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+</LinearLayout>

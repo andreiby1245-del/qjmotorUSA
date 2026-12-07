@@ -1,0 +1,223 @@
+.class public interface abstract Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;
+.super Ljava/lang/Object;
+.source "Object2IntSortedMap.java"
+
+# interfaces
+.implements Lit/unimi/dsi/fastutil/objects/Object2IntMap;
+.implements Ljava/util/SortedMap;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap$FastSortedEntrySet;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<K:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lit/unimi/dsi/fastutil/objects/Object2IntMap<",
+        "TK;>;",
+        "Ljava/util/SortedMap<",
+        "TK;",
+        "Ljava/lang/Integer;",
+        ">;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract comparator()Ljava/util/Comparator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Comparator<",
+            "-TK;>;"
+        }
+    .end annotation
+.end method
+
+.method public bridge synthetic entrySet()Lit/unimi/dsi/fastutil/objects/ObjectSet;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 34
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;->entrySet()Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public entrySet()Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lit/unimi/dsi/fastutil/objects/ObjectSortedSet<",
+            "Ljava/util/Map$Entry<",
+            "TK;",
+            "Ljava/lang/Integer;",
+            ">;>;"
+        }
+    .end annotation
+
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 112
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;->object2IntEntrySet()Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic entrySet()Ljava/util/Set;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 34
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;->entrySet()Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public abstract headMap(Ljava/lang/Object;)Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TK;)",
+            "Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap<",
+            "TK;>;"
+        }
+    .end annotation
+.end method
+
+.method public bridge synthetic headMap(Ljava/lang/Object;)Ljava/util/SortedMap;
+    .locals 0
+
+    .line 34
+    invoke-interface {p0, p1}, Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;->headMap(Ljava/lang/Object;)Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic keySet()Lit/unimi/dsi/fastutil/objects/ObjectSet;
+    .locals 0
+
+    .line 34
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;->keySet()Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public abstract keySet()Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lit/unimi/dsi/fastutil/objects/ObjectSortedSet<",
+            "TK;>;"
+        }
+    .end annotation
+.end method
+
+.method public bridge synthetic keySet()Ljava/util/Set;
+    .locals 0
+
+    .line 34
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;->keySet()Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic object2IntEntrySet()Lit/unimi/dsi/fastutil/objects/ObjectSet;
+    .locals 0
+
+    .line 34
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;->object2IntEntrySet()Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public abstract object2IntEntrySet()Lit/unimi/dsi/fastutil/objects/ObjectSortedSet;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lit/unimi/dsi/fastutil/objects/ObjectSortedSet<",
+            "Lit/unimi/dsi/fastutil/objects/Object2IntMap$Entry<",
+            "TK;>;>;"
+        }
+    .end annotation
+.end method
+
+.method public abstract subMap(Ljava/lang/Object;Ljava/lang/Object;)Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TK;TK;)",
+            "Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap<",
+            "TK;>;"
+        }
+    .end annotation
+.end method
+
+.method public bridge synthetic subMap(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/SortedMap;
+    .locals 0
+
+    .line 34
+    invoke-interface {p0, p1, p2}, Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;->subMap(Ljava/lang/Object;Ljava/lang/Object;)Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public abstract tailMap(Ljava/lang/Object;)Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TK;)",
+            "Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap<",
+            "TK;>;"
+        }
+    .end annotation
+.end method
+
+.method public bridge synthetic tailMap(Ljava/lang/Object;)Ljava/util/SortedMap;
+    .locals 0
+
+    .line 34
+    invoke-interface {p0, p1}, Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;->tailMap(Ljava/lang/Object;)Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public abstract values()Lit/unimi/dsi/fastutil/ints/IntCollection;
+.end method
+
+.method public bridge synthetic values()Ljava/util/Collection;
+    .locals 0
+
+    .line 34
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/objects/Object2IntSortedMap;->values()Lit/unimi/dsi/fastutil/ints/IntCollection;
+
+    move-result-object p0
+
+    return-object p0
+.end method

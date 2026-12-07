@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ic_welcome" android:scaleType="centerCrop" />
+    <TextView android:textColor="@color/font_white" android:gravity="center" android:id="@id/btn_experience" android:background="@drawable/shape_welcome_experience" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginBottom="66.0dp" android:text="@string/virtual_experience" android:layout_alignParentBottom="true" android:layout_marginHorizontal="30.0dp" />
+    <Button android:id="@id/btn_login" android:layout_height="44.0dp" android:layout_marginBottom="8.0dp" android:layout_above="@id/btn_experience" android:layout_marginHorizontal="30.0dp" style="@style/btn_selector" />
+</RelativeLayout>

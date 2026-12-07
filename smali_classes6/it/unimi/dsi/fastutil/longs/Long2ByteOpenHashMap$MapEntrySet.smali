@@ -1,0 +1,705 @@
+.class final Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;
+.super Lit/unimi/dsi/fastutil/objects/AbstractObjectSet;
+.source "Long2ByteOpenHashMap.java"
+
+# interfaces
+.implements Lit/unimi/dsi/fastutil/longs/Long2ByteMap$FastEntrySet;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x12
+    name = "MapEntrySet"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lit/unimi/dsi/fastutil/objects/AbstractObjectSet<",
+        "Lit/unimi/dsi/fastutil/longs/Long2ByteMap$Entry;",
+        ">;",
+        "Lit/unimi/dsi/fastutil/longs/Long2ByteMap$FastEntrySet;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+
+# direct methods
+.method private constructor <init>(Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;)V
+    .locals 0
+
+    .line 1000
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    invoke-direct {p0}, Lit/unimi/dsi/fastutil/objects/AbstractObjectSet;-><init>()V
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$1;)V
+    .locals 0
+
+    .line 1000
+    invoke-direct {p0, p1}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;-><init>(Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public clear()V
+    .locals 0
+
+    .line 1086
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->clear()V
+
+    return-void
+.end method
+
+.method public contains(Ljava/lang/Object;)Z
+    .locals 11
+
+    .line 1020
+    instance-of v0, p1, Ljava/util/Map$Entry;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 1021
+    :cond_0
+    check-cast p1, Ljava/util/Map$Entry;
+
+    .line 1022
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_9
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v0, v0, Ljava/lang/Long;
+
+    if-nez v0, :cond_1
+
+    goto/16 :goto_0
+
+    .line 1023
+    :cond_1
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_9
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v0, v0, Ljava/lang/Byte;
+
+    if-nez v0, :cond_2
+
+    goto :goto_0
+
+    .line 1024
+    :cond_2
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Long;
+
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v2
+
+    .line 1025
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Byte;
+
+    invoke-virtual {p1}, Ljava/lang/Byte;->byteValue()B
+
+    move-result p1
+
+    const-wide/16 v4, 0x0
+
+    cmp-long v0, v2, v4
+
+    const/4 v6, 0x1
+
+    if-nez v0, :cond_4
+
+    .line 1026
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-boolean v0, v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->containsNullKey:Z
+
+    if-eqz v0, :cond_3
+
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->value:[B
+
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->n:I
+
+    aget-byte p0, v0, p0
+
+    if-ne p0, p1, :cond_3
+
+    return v6
+
+    :cond_3
+    return v1
+
+    .line 1028
+    :cond_4
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->key:[J
+
+    .line 1031
+    invoke-static {v2, v3}, Lit/unimi/dsi/fastutil/HashCommon;->mix(J)J
+
+    move-result-wide v7
+
+    long-to-int v7, v7
+
+    iget-object v8, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget v8, v8, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->mask:I
+
+    and-int/2addr v7, v8
+
+    aget-wide v8, v0, v7
+
+    cmp-long v10, v8, v4
+
+    if-nez v10, :cond_5
+
+    return v1
+
+    :cond_5
+    cmp-long v8, v2, v8
+
+    if-nez v8, :cond_7
+
+    .line 1032
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->value:[B
+
+    aget-byte p0, p0, v7
+
+    if-ne p0, p1, :cond_6
+
+    return v6
+
+    :cond_6
+    return v1
+
+    :cond_7
+    add-int/2addr v7, v6
+
+    .line 1035
+    iget-object v8, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget v8, v8, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->mask:I
+
+    and-int/2addr v7, v8
+
+    aget-wide v8, v0, v7
+
+    cmp-long v10, v8, v4
+
+    if-nez v10, :cond_8
+
+    return v1
+
+    :cond_8
+    cmp-long v8, v2, v8
+
+    if-nez v8, :cond_7
+
+    .line 1036
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->value:[B
+
+    aget-byte p0, p0, v7
+
+    if-ne p0, p1, :cond_9
+
+    return v6
+
+    :cond_9
+    :goto_0
+    return v1
+.end method
+
+.method public fastForEach(Ljava/util/function/Consumer;)V
+    .locals 7
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/function/Consumer<",
+            "-",
+            "Lit/unimi/dsi/fastutil/longs/Long2ByteMap$Entry;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1099
+    new-instance v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntry;
+
+    iget-object v1, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    invoke-direct {v0, v1}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntry;-><init>(Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;)V
+
+    .line 1100
+    iget-object v1, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-boolean v1, v1, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->containsNullKey:Z
+
+    if-eqz v1, :cond_0
+
+    .line 1101
+    iget-object v1, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget v1, v1, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->n:I
+
+    iput v1, v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntry;->index:I
+
+    .line 1102
+    invoke-interface {p1, v0}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    .line 1104
+    :cond_0
+    iget-object v1, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget v1, v1, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->n:I
+
+    :goto_0
+    add-int/lit8 v2, v1, -0x1
+
+    if-eqz v1, :cond_2
+
+    iget-object v1, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-object v1, v1, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->key:[J
+
+    aget-wide v3, v1, v2
+
+    const-wide/16 v5, 0x0
+
+    cmp-long v1, v3, v5
+
+    if-eqz v1, :cond_1
+
+    .line 1105
+    iput v2, v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntry;->index:I
+
+    .line 1106
+    invoke-interface {p1, v0}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    :cond_1
+    move v1, v2
+
+    goto :goto_0
+
+    :cond_2
+    return-void
+.end method
+
+.method public fastIterator()Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lit/unimi/dsi/fastutil/objects/ObjectIterator<",
+            "Lit/unimi/dsi/fastutil/longs/Long2ByteMap$Entry;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1008
+    new-instance v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$FastEntryIterator;
+
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, v1}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$FastEntryIterator;-><init>(Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$1;)V
+
+    return-object v0
+.end method
+
+.method public forEach(Ljava/util/function/Consumer;)V
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/function/Consumer<",
+            "-",
+            "Lit/unimi/dsi/fastutil/longs/Long2ByteMap$Entry;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1092
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-boolean v0, v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->containsNullKey:Z
+
+    if-eqz v0, :cond_0
+
+    new-instance v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntry;
+
+    iget-object v1, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget v2, v1, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->n:I
+
+    invoke-direct {v0, v1, v2}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntry;-><init>(Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;I)V
+
+    invoke-interface {p1, v0}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    .line 1093
+    :cond_0
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget v0, v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->n:I
+
+    :goto_0
+    add-int/lit8 v1, v0, -0x1
+
+    if-eqz v0, :cond_2
+
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->key:[J
+
+    aget-wide v2, v0, v1
+
+    const-wide/16 v4, 0x0
+
+    cmp-long v0, v2, v4
+
+    if-eqz v0, :cond_1
+
+    new-instance v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntry;
+
+    iget-object v2, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    invoke-direct {v0, v2, v1}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntry;-><init>(Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;I)V
+
+    invoke-interface {p1, v0}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    :cond_1
+    move v0, v1
+
+    goto :goto_0
+
+    :cond_2
+    return-void
+.end method
+
+.method public iterator()Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lit/unimi/dsi/fastutil/objects/ObjectIterator<",
+            "Lit/unimi/dsi/fastutil/longs/Long2ByteMap$Entry;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1003
+    new-instance v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$EntryIterator;
+
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, v1}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$EntryIterator;-><init>(Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$1;)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic iterator()Ljava/util/Iterator;
+    .locals 0
+
+    .line 1000
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->iterator()Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public remove(Ljava/lang/Object;)Z
+    .locals 11
+
+    .line 1043
+    instance-of v0, p1, Ljava/util/Map$Entry;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    .line 1044
+    :cond_0
+    check-cast p1, Ljava/util/Map$Entry;
+
+    .line 1045
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_9
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v0, v0, Ljava/lang/Long;
+
+    if-nez v0, :cond_1
+
+    goto/16 :goto_0
+
+    .line 1046
+    :cond_1
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_9
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v0, v0, Ljava/lang/Byte;
+
+    if-nez v0, :cond_2
+
+    goto/16 :goto_0
+
+    .line 1047
+    :cond_2
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Long;
+
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v2
+
+    .line 1048
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Byte;
+
+    invoke-virtual {p1}, Ljava/lang/Byte;->byteValue()B
+
+    move-result p1
+
+    const-wide/16 v4, 0x0
+
+    cmp-long v0, v2, v4
+
+    const/4 v6, 0x1
+
+    if-nez v0, :cond_4
+
+    .line 1050
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-boolean v0, v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->containsNullKey:Z
+
+    if-eqz v0, :cond_3
+
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->value:[B
+
+    iget-object v2, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget v2, v2, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->n:I
+
+    aget-byte v0, v0, v2
+
+    if-ne v0, p1, :cond_3
+
+    .line 1051
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    invoke-static {p0}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->access$400(Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;)B
+
+    return v6
+
+    :cond_3
+    return v1
+
+    .line 1057
+    :cond_4
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->key:[J
+
+    .line 1060
+    invoke-static {v2, v3}, Lit/unimi/dsi/fastutil/HashCommon;->mix(J)J
+
+    move-result-wide v7
+
+    long-to-int v7, v7
+
+    iget-object v8, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget v8, v8, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->mask:I
+
+    and-int/2addr v7, v8
+
+    aget-wide v8, v0, v7
+
+    cmp-long v10, v8, v4
+
+    if-nez v10, :cond_5
+
+    return v1
+
+    :cond_5
+    cmp-long v8, v8, v2
+
+    if-nez v8, :cond_7
+
+    .line 1062
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->value:[B
+
+    aget-byte v0, v0, v7
+
+    if-ne v0, p1, :cond_6
+
+    .line 1063
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    invoke-static {p0, v7}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->access$500(Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;I)B
+
+    return v6
+
+    :cond_6
+    return v1
+
+    :cond_7
+    add-int/2addr v7, v6
+
+    .line 1069
+    iget-object v8, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget v8, v8, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->mask:I
+
+    and-int/2addr v7, v8
+
+    aget-wide v8, v0, v7
+
+    cmp-long v10, v8, v4
+
+    if-nez v10, :cond_8
+
+    return v1
+
+    :cond_8
+    cmp-long v8, v8, v2
+
+    if-nez v8, :cond_7
+
+    .line 1071
+    iget-object v8, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget-object v8, v8, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->value:[B
+
+    aget-byte v8, v8, v7
+
+    if-ne v8, p1, :cond_7
+
+    .line 1072
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    invoke-static {p0, v7}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->access$500(Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;I)B
+
+    return v6
+
+    :cond_9
+    :goto_0
+    return v1
+.end method
+
+.method public size()I
+    .locals 0
+
+    .line 1081
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    iget p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;->size:I
+
+    return p0
+.end method
+
+.method public spliterator()Lit/unimi/dsi/fastutil/objects/ObjectSpliterator;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lit/unimi/dsi/fastutil/objects/ObjectSpliterator<",
+            "Lit/unimi/dsi/fastutil/longs/Long2ByteMap$Entry;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1013
+    new-instance v0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$EntrySpliterator;
+
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->this$0:Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;
+
+    invoke-direct {v0, p0}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$EntrySpliterator;-><init>(Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap;)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic spliterator()Ljava/util/Spliterator;
+    .locals 0
+
+    .line 1000
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/longs/Long2ByteOpenHashMap$MapEntrySet;->spliterator()Lit/unimi/dsi/fastutil/objects/ObjectSpliterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method

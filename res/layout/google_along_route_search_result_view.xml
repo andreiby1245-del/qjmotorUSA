@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="50.0dp" android:paddingStart="14.0dp" android:paddingEnd="14.0dp">
+        <TextView android:textSize="@dimen/t_3" android:textStyle="normal" android:textColor="@color/c_t1_google" android:id="@id/tv_along_route_list_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:id="@id/iv_along_route_list_close" android:background="@drawable/bg_poi_card_close_btn" android:padding="5.0dp" android:layout_width="26.0dp" android:layout_height="26.0dp" android:src="@null" android:scaleType="fitCenter" android:contentDescription="@android:string/cancel" />
+    </LinearLayout>
+    <View android:background="@color/along_route_header_divider" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <FrameLayout android:id="@id/fl_along_route_results_body" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_along_route_results" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:nestedScrollingEnabled="true" />
+        <ProgressBar android:layout_gravity="center" android:id="@id/pb_along_route_loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?android:progressBarStyle" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/text_2_color" android:layout_gravity="center" android:id="@id/tv_along_route_empty" android:padding="24.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+</merge>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/page_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:map="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:id="@id/status_bar" android:layout_width="match_parent" android:layout_height="0.0dp" />
+        <com.scwang.smart.refresh.layout.SmartRefreshLayout android:id="@id/refresh_layout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" map:srlEnableLoadMore="false" map:srlEnablePreviewInEditMode="true" map:srlEnableRefresh="true">
+            <com.scwang.smart.refresh.header.ClassicsHeader android:id="@id/refresh_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" map:srlTextFailed="@string/failed_to_refresh_vehicle_status" map:srlTextFinish="@string/success_to_refresh_vehicle_status" map:srlTextRefreshing="@string/refreshing_vehicle_status" map:srlTextRelease="@string/pulling_vehicle_status" map:srlTextUpdate="@string/srl_com_header_update" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <androidx.core.widget.NestedScrollView android:id="@id/scrollview" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageView android:id="@id/fg_car_main_motor_bg" android:layout_width="match_parent" android:layout_height="470.0dp" android:scaleType="centerCrop" />
+                        <LinearLayout android:orientation="vertical" android:id="@id/fg_car_main_content" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <RelativeLayout android:id="@id/ll_motor_status" android:layout_width="match_parent" android:layout_height="80.0dp" android:layout_marginTop="48.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+                                <LinearLayout android:orientation="horizontal" android:id="@id/fg_car_main_endurance_ll" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                    <TextView android:textSize="32.0sp" android:textColor="@color/font_white" android:id="@id/fg_car_main_endurance" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                                    <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_white" android:id="@id/fg_car_main_endurance_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="km" android:layout_marginStart="4.0dp" />
+                                    <ImageView android:id="@id/fg_car_main_endurance_tip" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@null" android:scaleType="centerCrop" />
+                                </LinearLayout>
+                                <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/fg_car_main_power_ll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_below="@id/fg_car_main_endurance_ll">
+                                    <com.motor.utillibrary.widget.CustomRelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rl_motor_power" android:visibility="gone" android:layout_width="54.0dp" android:layout_height="22.0dp" map:bgColor="@color/_1affffff" map:cornerRadius="4.0dp" map:cornerType="rounderAll">
+                                        <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_regular" android:id="@id/text_motor_power" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="2.0dp" android:layout_centerInParent="true" android:layout_marginStart="2.0dp" map:drawableStartCompat="@null" />
+                                    </com.motor.utillibrary.widget.CustomRelativeLayout>
+                                    <com.motor.utillibrary.widget.CustomRelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rl_motor_voltage" android:visibility="gone" android:layout_width="52.0dp" android:layout_height="22.0dp" android:layout_marginStart="4.0dp" map:bgColor="@color/_1affffff" map:cornerRadius="4.0dp" map:cornerType="rounderAll">
+                                        <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_regular" android:id="@id/text_motor_voltage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="2.0dp" android:layout_centerInParent="true" android:layout_marginStart="2.0dp" map:drawableStartCompat="@null" />
+                                    </com.motor.utillibrary.widget.CustomRelativeLayout>
+                                </LinearLayout>
+                                <ImageView android:id="@id/blue_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_alignParentEnd="true" />
+                                <ImageView android:id="@id/net_state" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_marginEnd="12.0dp" android:layout_toStartOf="@id/blue_state" />
+                            </RelativeLayout>
+                            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical">
+                                <ImageView android:id="@id/motor_picture" android:layout_width="250.0dp" android:layout_height="165.0dp" android:scaleType="centerInside" android:layout_centerHorizontal="true" />
+                                <ImageView android:id="@id/motor_theft" android:visibility="gone" android:layout_width="158.0dp" android:layout_height="72.0dp" android:src="@null" android:layout_centerInParent="true" />
+                            </RelativeLayout>
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_function_normal" android:background="@drawable/shape_bg_1c1c1f_radius_16" android:paddingBottom="@dimen/common_marginVertical" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" android:paddingHorizontal="@dimen/common_marginHorizontal" />
+                            <com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:id="@id/fg_car_main_map_ll" android:visibility="gone" android:clipChildren="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="12.0dp" map:bgColor="@color/_1c1c1f" map:cornerRadius="12.0dp" map:cornerType="rounderAll">
+                                <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" map:cardCornerRadius="8.0dp" map:cardElevation="0.0dp">
+                                    <androidx.fragment.app.FragmentContainerView android:id="@id/fg_car_main_map" android:layout_width="match_parent" android:layout_height="100.0dp" />
+                                </androidx.cardview.widget.CardView>
+                                <TextView android:id="@id/fg_car_main_map_address" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7.0dp" android:layout_marginBottom="12.0dp" android:drawablePadding="12.0dp" android:lineSpacingMultiplier="1.2" android:drawableStart="@drawable/ic_location_navi" android:layout_marginHorizontal="10.0dp" />
+                            </com.motor.utillibrary.widget.CustomLinearLayout>
+                            <LinearLayout android:orientation="vertical" android:id="@id/ll_function_common" android:background="@drawable/shape_bg_1c1c1f_radius_16" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:text="@string/smart_service_introduce_four" android:layout_marginStart="12.0dp" />
+                                <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_function_common" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="8.0dp" android:paddingEnd="4.0dp" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </RelativeLayout>
+                </androidx.core.widget.NestedScrollView>
+                <RelativeLayout android:id="@id/head_rl" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/common_marginHorizontal">
+                    <TextView android:textSize="@dimen/font_max" android:textColor="@color/font_white" android:id="@id/motor_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:layout_centerVertical="true" map:drawableEndCompat="@null" />
+                </RelativeLayout>
+            </RelativeLayout>
+        </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+    </LinearLayout>
+    <RelativeLayout android:id="@id/empty_rl" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/empty_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+        <com.motor.utillibrary.widget.CustomTextView android:textSize="@dimen/font_big" android:textColor="@color/btn_enable_text" android:gravity="center" android:id="@id/empty_bind" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="40.0dp" android:text="@string/add_motor" android:layout_alignParentBottom="true" android:layout_marginHorizontal="30.0dp" map:bgColor="@color/btn_enable" map:cornerRadius="26.0dp" map:cornerType="rounderAll" />
+    </RelativeLayout>
+    <com.qjmotor.internation.widget.DragFloatActionButton android:id="@id/fg_car_panel" android:background="@null" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="80.0dp" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

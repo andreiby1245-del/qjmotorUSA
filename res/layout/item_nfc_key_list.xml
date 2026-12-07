@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="140.0dp" android:layout_marginTop="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@null" android:scaleType="fitXY" />
+    <TextView android:textSize="@dimen/font_pro" android:textColor="@color/_595959" android:id="@id/item_nfc_key_list_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginStart="20.0dp" />
+    <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginTop="20.0dp" android:src="@null" android:layout_marginEnd="20.0dp" android:layout_alignParentEnd="true" />
+    <TextView android:textColor="@color/_333333" android:gravity="center" android:id="@id/item_nfc_key_list_delete" android:background="@drawable/shape_border_666666_radius_15" android:layout_width="60.0dp" android:layout_height="30.0dp" android:layout_marginBottom="20.0dp" android:text="@string/delete" android:layout_alignParentBottom="true" android:layout_marginEnd="20.0dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

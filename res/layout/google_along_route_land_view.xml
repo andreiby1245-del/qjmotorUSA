@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewFlipper android:id="@id/vf_along_route_phases" android:layout_width="match_parent" android:layout_height="match_parent" android:measureAllChildren="false">
+        <net.easyconn.carman.google.map.view.alongRoute.AlongRouteSearchTypeView android:id="@id/along_route_type_view" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:elevation="12.0dp" />
+        <net.easyconn.carman.google.map.view.alongRoute.AlongRouteSearchResultView android:layout_gravity="start" android:id="@id/ll_along_route_result_list" android:background="@drawable/bg_along_route_bottom_sheet_port" android:focusable="true" android:clickable="true" android:layout_width="@dimen/along_route_land_sheet_max_width" android:layout_height="match_parent" android:layout_marginTop="16.0dp" android:elevation="12.0dp" />
+        <net.easyconn.carman.google.map.view.alongRoute.AlongRoutePoiDetailView android:layout_gravity="start|bottom" android:id="@id/ll_along_route_poi_detail" android:background="@drawable/bg_along_route_bottom_sheet_port" android:focusable="true" android:clickable="true" android:layout_width="@dimen/along_route_land_sheet_max_width" android:layout_height="wrap_content" android:elevation="12.0dp" />
+    </ViewFlipper>
+    <net.easyconn.carman.google.map.view.MirrorGoogleLoadingView android:id="@id/mg_loading" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

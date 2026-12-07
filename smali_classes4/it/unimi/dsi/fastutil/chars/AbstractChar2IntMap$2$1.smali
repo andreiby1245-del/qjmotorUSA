@@ -1,0 +1,137 @@
+.class Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2$1;
+.super Ljava/lang/Object;
+.source "AbstractChar2IntMap.java"
+
+# interfaces
+.implements Lit/unimi/dsi/fastutil/ints/IntIterator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2;->iterator()Lit/unimi/dsi/fastutil/ints/IntIterator;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field private final i:Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lit/unimi/dsi/fastutil/objects/ObjectIterator<",
+            "Lit/unimi/dsi/fastutil/chars/Char2IntMap$Entry;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field final synthetic this$1:Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2;
+
+
+# direct methods
+.method constructor <init>(Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2;)V
+    .locals 0
+
+    .line 324
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2$1;->this$1:Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 325
+    iget-object p1, p1, Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2;->this$0:Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap;
+
+    invoke-static {p1}, Lit/unimi/dsi/fastutil/chars/Char2IntMaps;->fastIterator(Lit/unimi/dsi/fastutil/chars/Char2IntMap;)Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2$1;->i:Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+
+    return-void
+.end method
+
+.method static synthetic lambda$forEachRemaining$0(Ljava/util/function/IntConsumer;Lit/unimi/dsi/fastutil/chars/Char2IntMap$Entry;)V
+    .locals 0
+
+    .line 344
+    invoke-interface {p1}, Lit/unimi/dsi/fastutil/chars/Char2IntMap$Entry;->getIntValue()I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Ljava/util/function/IntConsumer;->accept(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic forEachRemaining(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 324
+    check-cast p1, Ljava/util/function/IntConsumer;
+
+    invoke-virtual {p0, p1}, Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2$1;->forEachRemaining(Ljava/util/function/IntConsumer;)V
+
+    return-void
+.end method
+
+.method public forEachRemaining(Ljava/util/function/IntConsumer;)V
+    .locals 1
+
+    .line 344
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2$1;->i:Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+
+    new-instance v0, Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2$1$$ExternalSyntheticLambda0;
+
+    invoke-direct {v0, p1}, Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2$1$$ExternalSyntheticLambda0;-><init>(Ljava/util/function/IntConsumer;)V
+
+    invoke-interface {p0, v0}, Lit/unimi/dsi/fastutil/objects/ObjectIterator;->forEachRemaining(Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public hasNext()Z
+    .locals 0
+
+    .line 334
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2$1;->i:Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/objects/ObjectIterator;->hasNext()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public nextInt()I
+    .locals 0
+
+    .line 329
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2$1;->i:Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/objects/ObjectIterator;->next()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lit/unimi/dsi/fastutil/chars/Char2IntMap$Entry;
+
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/chars/Char2IntMap$Entry;->getIntValue()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public remove()V
+    .locals 0
+
+    .line 339
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/chars/AbstractChar2IntMap$2$1;->i:Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/objects/ObjectIterator;->remove()V
+
+    return-void
+.end method

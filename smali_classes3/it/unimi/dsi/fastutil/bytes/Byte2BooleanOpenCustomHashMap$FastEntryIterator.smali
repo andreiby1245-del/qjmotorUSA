@@ -1,0 +1,143 @@
+.class final Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$FastEntryIterator;
+.super Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapIterator;
+.source "Byte2BooleanOpenCustomHashMap.java"
+
+# interfaces
+.implements Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x12
+    name = "FastEntryIterator"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapIterator<",
+        "Ljava/util/function/Consumer<",
+        "-",
+        "Lit/unimi/dsi/fastutil/bytes/Byte2BooleanMap$Entry;",
+        ">;>;",
+        "Lit/unimi/dsi/fastutil/objects/ObjectIterator<",
+        "Lit/unimi/dsi/fastutil/bytes/Byte2BooleanMap$Entry;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field private final entry:Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapEntry;
+
+.field final synthetic this$0:Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap;
+
+
+# direct methods
+.method private constructor <init>(Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap;)V
+    .locals 1
+
+    .line 827
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$FastEntryIterator;->this$0:Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, p1, v0}, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapIterator;-><init>(Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap;Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$1;)V
+
+    .line 828
+    new-instance v0, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapEntry;
+
+    invoke-direct {v0, p1}, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapEntry;-><init>(Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap;)V
+
+    iput-object v0, p0, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$FastEntryIterator;->entry:Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapEntry;
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap;Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$1;)V
+    .locals 0
+
+    .line 827
+    invoke-direct {p0, p1}, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$FastEntryIterator;-><init>(Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method bridge synthetic acceptOnIndex(Ljava/lang/Object;I)V
+    .locals 0
+
+    .line 827
+    check-cast p1, Ljava/util/function/Consumer;
+
+    invoke-virtual {p0, p1, p2}, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$FastEntryIterator;->acceptOnIndex(Ljava/util/function/Consumer;I)V
+
+    return-void
+.end method
+
+.method final acceptOnIndex(Ljava/util/function/Consumer;I)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/function/Consumer<",
+            "-",
+            "Lit/unimi/dsi/fastutil/bytes/Byte2BooleanMap$Entry;",
+            ">;I)V"
+        }
+    .end annotation
+
+    .line 839
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$FastEntryIterator;->entry:Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapEntry;
+
+    iput p2, v0, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapEntry;->index:I
+
+    .line 840
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$FastEntryIterator;->entry:Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapEntry;
+
+    invoke-interface {p1, p0}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public bridge synthetic forEachRemaining(Ljava/util/function/Consumer;)V
+    .locals 0
+
+    .line 827
+    invoke-super {p0, p1}, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapIterator;->forEachRemaining(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public next()Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapEntry;
+    .locals 2
+
+    .line 832
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$FastEntryIterator;->entry:Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapEntry;
+
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$FastEntryIterator;->nextEntry()I
+
+    move-result v1
+
+    iput v1, v0, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapEntry;->index:I
+
+    .line 833
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$FastEntryIterator;->entry:Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapEntry;
+
+    return-object p0
+.end method
+
+.method public bridge synthetic next()Ljava/lang/Object;
+    .locals 0
+
+    .line 827
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$FastEntryIterator;->next()Lit/unimi/dsi/fastutil/bytes/Byte2BooleanOpenCustomHashMap$MapEntry;
+
+    move-result-object p0
+
+    return-object p0
+.end method

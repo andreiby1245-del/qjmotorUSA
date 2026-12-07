@@ -1,0 +1,26 @@
+.class final Lcom/google/android/libraries/navigation/internal/gy/i;
+.super Ljava/lang/ThreadLocal;
+.source "PG"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/ThreadLocal;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method protected final bridge synthetic initialValue()Ljava/lang/Object;
+    .locals 0
+
+    const/16 p0, 0x9
+
+    new-array p0, p0, [F
+
+    return-object p0
+.end method

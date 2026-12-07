@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/im_way" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/title_icon_name_link_way" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="@dimen/t_4" android:textColor="@color/c_t1_google" android:ellipsize="end" android:id="@id/tv_waypoint_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:textDirection="locale" android:layout_marginEnd="@dimen/dp_40" app:layout_constraintBottom_toBottomOf="@id/im_way" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/im_way" app:layout_constraintTop_toTopOf="@id/im_way" />
+    <ImageView android:id="@id/iv_delete_waypoint" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/title_icon_name_close" app:layout_constraintBottom_toBottomOf="@id/im_way" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/im_way" />
+    <View android:id="@id/v_divider" android:background="@color/line_bg" android:layout_width="0.0dp" android:layout_height="1.0dp" android:layout_marginStart="40.0dp" android:layout_marginEnd="40.0dp" app:layout_constraintBottom_toBottomOf="@id/im_way" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

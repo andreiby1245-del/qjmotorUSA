@@ -1,0 +1,61 @@
+.class Lcom/example/mylibrary/ui/file/details/FileDetailsActivity$4;
+.super Landroidx/viewpager2/widget/ViewPager2$OnPageChangeCallback;
+.source "FileDetailsActivity.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/example/mylibrary/ui/file/details/FileDetailsActivity;->initData()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/example/mylibrary/ui/file/details/FileDetailsActivity;
+
+
+# direct methods
+.method constructor <init>(Lcom/example/mylibrary/ui/file/details/FileDetailsActivity;)V
+    .locals 0
+
+    .line 232
+    iput-object p1, p0, Lcom/example/mylibrary/ui/file/details/FileDetailsActivity$4;->this$0:Lcom/example/mylibrary/ui/file/details/FileDetailsActivity;
+
+    invoke-direct {p0}, Landroidx/viewpager2/widget/ViewPager2$OnPageChangeCallback;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onPageScrollStateChanged(I)V
+    .locals 0
+
+    .line 235
+    invoke-super {p0, p1}, Landroidx/viewpager2/widget/ViewPager2$OnPageChangeCallback;->onPageScrollStateChanged(I)V
+
+    .line 237
+    iget-object p0, p0, Lcom/example/mylibrary/ui/file/details/FileDetailsActivity$4;->this$0:Lcom/example/mylibrary/ui/file/details/FileDetailsActivity;
+
+    invoke-static {p0}, Lcom/example/mylibrary/ui/file/details/FileDetailsActivity;->access$600(Lcom/example/mylibrary/ui/file/details/FileDetailsActivity;)Lcom/example/mylibrary/base/base/widget/CenteredRecyclerView;
+
+    move-result-object p0
+
+    if-nez p1, :cond_0
+
+    const/4 p1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    :goto_0
+    invoke-virtual {p0, p1}, Lcom/example/mylibrary/base/base/widget/CenteredRecyclerView;->setNestedScrollingEnabled(Z)V
+
+    return-void
+.end method

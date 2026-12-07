@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="y2017">2017.0px</dimen>
+    <dimen name="y2018">2018.0px</dimen>
+    <dimen name="y2019">2019.0px</dimen>
+    <dimen name="y2020">2020.0px</dimen>
+    <dimen name="y2021">2021.0px</dimen>
+    <dimen name="y2022">2022.0px</dimen>
+    <dimen name="y2023">2023.0px</dimen>
+    <dimen name="y2024">2024.0px</dimen>
+    <dimen name="y2025">2025.0px</dimen>
+    <dimen name="y2026">2026.0px</dimen>
+    <dimen name="y2027">2027.0px</dimen>
+    <dimen name="y2028">2028.0px</dimen>
+    <dimen name="y2029">2029.0px</dimen>
+    <dimen name="y2030">2030.0px</dimen>
+</resources>

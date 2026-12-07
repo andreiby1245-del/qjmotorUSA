@@ -1,0 +1,47 @@
+.class public final Lnet/easyconn/carman/ec/R$style;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lnet/easyconn/carman/ec/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "style"
+.end annotation
+
+
+# static fields
+.field public static final AVLoadingIndicatorView:I = 0x7f150000
+
+.field public static final AVLoadingIndicatorView_Large:I = 0x7f150001
+
+.field public static final AVLoadingIndicatorView_Small:I = 0x7f150002
+
+.field public static final AppSplash:I = 0x7f150011
+
+.field public static final EasyConnTransparent:I = 0x7f15013f
+
+.field public static final TranslucentTheme:I = 0x7f1503cc
+
+.field public static final direction_function_dialog:I = 0x7f150585
+
+.field public static final home_txt_shadow_style:I = 0x7f1505bf
+
+.field public static final left_menu_item_iv:I = 0x7f1505ca
+
+.field public static final left_menu_item_parent:I = 0x7f1505cb
+
+.field public static final progressBar:I = 0x7f1505f6
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

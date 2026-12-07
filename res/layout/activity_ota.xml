@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <ScrollView android:id="@id/scroll" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/image_bg" android:background="@drawable/shape_ota_bg_default" android:layout_width="match_parent" android:layout_height="362.0dp" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center_horizontal" android:id="@id/image_ota_status" android:layout_width="182.0dp" android:layout_height="182.0dp" android:layout_marginTop="142.0dp" android:src="@null" />
+                    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp">
+                        <TextView android:textSize="@dimen/font_max" android:textColor="@color/font_white" android:layout_gravity="center_horizontal" android:id="@id/text_ota_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginHorizontal="12.0dp" />
+                        <ImageView android:layout_gravity="center_vertical" android:id="@id/image_circle_status" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@null" android:layout_marginStart="8.0dp" app:tint="@color/white" />
+                    </LinearLayout>
+                    <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_light" android:layout_gravity="center_horizontal" android:id="@id/text_ota_size" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_ota" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+                    <com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:id="@id/ll_attention" android:padding="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/_1c1c1f" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                        <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:textColor="@color/font_medium" android:id="@id/text_attention_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ota_update_attention_title" android:layout_marginStart="@dimen/common_marginHorizontal" app:drawableStartCompat="@null" />
+                        <TextView android:textColor="@color/font_regular" android:id="@id/text_attention" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/ota_update_attention" android:lineSpacingMultiplier="1.3" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                        <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_regular" android:gravity="center_vertical" android:id="@id/text_update_condition_acc" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="@string/ota_precondition_acc" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                        <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_regular" android:gravity="center_vertical" android:id="@id/text_update_condition_speed" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/ota_precondition_speed" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                        <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_regular" android:gravity="center_vertical" android:id="@id/text_update_condition_voltage" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/ota_precondition_voltage" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                    </com.motor.utillibrary.widget.CustomLinearLayout>
+                    <ProgressBar android:id="@id/progress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="4.0dp" android:layout_marginTop="40.0dp" android:max="100" android:progressDrawable="@drawable/shape_ota_percent" android:layout_marginHorizontal="32.0dp" style="@android:style/Widget.ProgressBar.Horizontal" />
+                    <TextView android:layout_gravity="center_horizontal" android:id="@id/text_progress" android:visibility="gone" android:layout_marginTop="@dimen/common_marginVertical" style="@style/font_color_white" />
+                    <com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:id="@id/rl_update_condition" android:padding="@dimen/common_marginHorizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/_1c1c1f" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                        <TextView android:textStyle="bold" android:id="@id/text_update_condition_title" android:text="@string/ota_check_result_title" android:drawablePadding="6.0dp" style="@style/font_color_white_big" />
+                        <TextView android:textColor="@color/_f5b754" android:id="@id/text_update_condition" android:layout_marginTop="@dimen/common_marginVertical" android:text="@string/ota_update_notice_detail" android:lineSpacingMultiplier="1.5" style="@style/font_color_regular_small" />
+                    </com.motor.utillibrary.widget.CustomLinearLayout>
+                </LinearLayout>
+            </RelativeLayout>
+        </ScrollView>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:id="@id/status_bar" android:background="@color/base_status_color" android:layout_width="match_parent" android:layout_height="0.0dp" />
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/rl_title" android:layout_width="match_parent" android:layout_height="?actionBarSize">
+                <View android:id="@id/rl_title_bg" android:background="@color/base_status_color" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <ImageView android:id="@id/image_back" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_title_back_white" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+                <TextView android:textStyle="bold" android:textColor="@color/white" android:text="@string/ota_update_title" android:layout_centerInParent="true" style="@style/font_color_bold_big" />
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_image_agree" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginHorizontal">
+        <ImageView android:id="@id/image_agree" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@null" android:layout_marginStart="@dimen/common_marginHorizontal" />
+        <TextView android:textColor="@color/font_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ota_update_agree" android:layout_marginStart="5.0dp" />
+    </LinearLayout>
+    <TextView android:gravity="center" android:id="@id/text_expected_time" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" />
+    <Button android:id="@id/btn_ota_update" android:visibility="gone" android:layout_margin="@dimen/common_marginHorizontal" android:text="@string/ota_download_now" style="@style/btn_selector" />
+</LinearLayout>

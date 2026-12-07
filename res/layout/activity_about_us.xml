@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qjmotor.internation.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="@string/about_us" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/image" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_marginTop="50.0dp" android:src="@mipmap/ic_launcher" />
+    <TextView android:textStyle="bold" android:textColor="@color/font_white" android:layout_gravity="center_horizontal" android:id="@id/text_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:text="@string/app_name" />
+    <TextView android:layout_gravity="center_horizontal" android:id="@id/text_version" android:layout_marginTop="2.0dp" android:text="0.0.0" style="@style/font_color_regular" />
+    <com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/_1c1c1f" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+        <com.qjmotor.internation.widget.ComOptionView android:id="@id/app_user_agreement" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_title_text="@string/set_user_agreement" />
+        <com.qjmotor.internation.widget.ComOptionView android:id="@id/app_privacy_policy" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_title_text="@string/privacy_policy" app:line_gone="true" />
+    </com.motor.utillibrary.widget.CustomLinearLayout>
+</LinearLayout>

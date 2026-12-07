@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qjmotor.internation.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="@string/map_vehicle_fence_title" app:right_text="@string/save" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <View android:id="@id/map" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/common_marginVertical" android:src="@null" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/dp_10" android:layout_alignParentEnd="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/fence_tip_ll" android:background="#242424" android:visibility="visible" android:layout_width="match_parent" android:layout_height="44.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/map_vehicle_fence_empty" android:layout_weight="1.0" android:layout_marginStart="6.0dp" />
+            <ImageView android:id="@id/fence_tip_close" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/icon_edit_delete" android:scaleType="centerInside" app:tint="@color/font_regular" />
+        </LinearLayout>
+    </RelativeLayout>
+    <com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:id="@id/bottomView" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:bgColor="@color/page_bg" app:cornerRadius="14.0dp" app:cornerType="rounderTopAll" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="@string/map_vehicle_fence_open" android:lines="1" android:layout_weight="1.0" style="@style/font_color_regular" />
+            <androidx.appcompat.widget.SwitchCompat android:id="@id/fence_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:thumb="@drawable/selector_switch_thumb" android:track="@drawable/selector_switch_truck" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="23.0dp">
+            <TextView android:text="@string/fence_radius" android:lines="1" android:layout_weight="1.0" style="@style/font_color_regular" />
+            <TextView android:textColor="@color/font_regular" android:id="@id/fence_radius" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <SeekBar android:id="@id/fence_seekBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:maxHeight="2.0dp" android:max="299" android:progress="0" android:progressDrawable="@drawable/seekbar_fence" android:minHeight="2.0dp" android:thumb="@drawable/shape_circle_f5b754" android:layout_alignParentBottom="true" android:layout_centerInParent="true" android:splitTrack="false" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/fence_address_ll" android:background="@color/_333333" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginTop="15.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+            <TextView android:gravity="start|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fence_center" />
+            <TextView android:textColorHint="@color/font_light" android:gravity="end" android:id="@id/fence_address" android:layout_width="0.0dp" android:hint="@string/map_fence_choose_center" android:layout_weight="1.0" style="@style/font_color_bold_small" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:background="@color/_333333" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginTop="8.0dp" android:layout_marginBottom="20.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+            <TextView android:textColorHint="@color/font_light" android:gravity="start|center" android:id="@id/fence_time_start" android:layout_width="0.0dp" android:layout_height="match_parent" android:hint="@string/choose_start_time" android:layout_weight="1.0" style="@style/font_color_bold_small" />
+            <TextView android:text="@string/to" style="@style/font_color_regular_small" />
+            <TextView android:textColorHint="@color/font_light" android:gravity="end|center" android:id="@id/fence_time_end" android:layout_width="0.0dp" android:layout_height="match_parent" android:hint="@string/choose_end_time" android:layout_weight="1.0" android:paddingStart="20.0dp" style="@style/font_color_bold_small" />
+        </LinearLayout>
+    </com.motor.utillibrary.widget.CustomLinearLayout>
+</LinearLayout>

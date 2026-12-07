@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.example.mylibrary.base.base.widget.RecorderTbTitleBar android:id="@id/title_bar" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_55" app:recorderTbLeftIcon="?recorderSdkIconLeft" app:recorderTbLeftIconHeight="@dimen/dp_24" app:recorderTbLeftIconWidth="@dimen/dp_24" app:recorderTbLineVisible="false" app:recorderTbTitle="@string/recorder_Sdk_layout_setting_title" app:recorderTbTitleColor="?recorderSdktitleColor" app:recorderTbTitleSize="@dimen/sp_16" />
+        <com.hjq.shape.layout.ShapeLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dp_12" app:shape_radius="@dimen/dp_12" app:shape_solidColor="?recorderSdkaddDeviceBotmBgColor">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_file_time" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_layout_setting_record_file_duration" />
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextFalseColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_layout_setting_record_file_duration_desc" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:id="@id/tv_rec_split_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_setting_duration_1min" android:layout_marginStart="@dimen/dp_16" />
+                <ImageView android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="?recorderSdkSettingBack" android:layout_marginStart="@dimen/dp_4" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_layout_setting_time_watermark" />
+                </LinearLayout>
+                <com.example.mylibrary.base.base.view.SwitchButton android:id="@id/sw_osd" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_24" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_layout_setting_rear_mirror" />
+                </LinearLayout>
+                <com.example.mylibrary.base.base.view.SwitchButton android:id="@id/sw_rear_mirror" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_24" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_video_frame_rate" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_layout_setting_timelapse_rate" />
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextFalseColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_layout_setting_timelapse_rate_desc" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:id="@id/tv_timelapse_rate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_setting_off" android:layout_marginStart="@dimen/dp_16" />
+                <ImageView android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="?recorderSdkSettingBack" android:layout_marginStart="@dimen/dp_4" />
+            </LinearLayout>
+        </com.hjq.shape.layout.ShapeLinearLayout>
+        <com.hjq.shape.layout.ShapeLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/dp_12" app:shape_radius="@dimen/dp_12" app:shape_solidColor="?recorderSdkaddDeviceBotmBgColor">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_name" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_layout_setting_wifi_name" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dp_16" />
+                <ImageView android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="?recorderSdkSettingBack" android:layout_marginStart="@dimen/dp_4" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_upd_pwd" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_layout_setting_wifi_pwd" />
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextFalseColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_layout_setting_wifi_pwd_desc" />
+                </LinearLayout>
+                <ImageView android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="?recorderSdkSettingBack" android:layout_marginStart="@dimen/dp_4" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_layout_setting_firmware_version" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:id="@id/tv_softver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dp_16" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_format" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_layout_setting_format_sd" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:id="@id/tv_sdformat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dp_16" />
+                <ImageView android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="?recorderSdkSettingBack" android:layout_marginStart="@dimen/dp_4" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_factory_restoration" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_layout_setting_factory_reset" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.hjq.shape.layout.ShapeLinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

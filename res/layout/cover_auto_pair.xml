@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/C_Main_BG" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guide_title" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintGuide_begin="@dimen/all_layout_title_height" />
+    <ImageView android:id="@id/layer_back_press" android:layout_width="40.0dp" android:layout_height="40.0dp" app:layout_constraintBottom_toBottomOf="@id/guide_title" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="@dimen/t_1" android:textColor="@color/theme_jump_text_color" android:gravity="center" android:id="@id/tv_jump" android:layout_width="48.0dp" android:layout_height="40.0dp" android:text="@string/welcome_skip" android:layout_marginEnd="8.0dp" app:layout_constraintBottom_toBottomOf="@id/guide_title" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_container" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/iv_icon" android:layout_width="255.0dp" android:layout_height="183.0dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/white" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="38.0dp" android:paddingStart="14.0dp" android:paddingEnd="14.0dp" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/white_0.5" android:id="@id/tv_name_desc" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:paddingStart="14.0dp" android:paddingEnd="14.0dp" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/bluetooth_auto_pair_color_selector" android:gravity="center" android:id="@id/tv_back" android:layout_width="140.0dp" android:layout_height="42.0dp" android:layout_marginTop="26.0dp" android:text="@string/tosetting" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

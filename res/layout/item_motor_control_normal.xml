@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="88.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical">
+            <ImageView android:id="@id/ll_icon_bg" android:layout_width="match_parent" android:layout_height="44.0dp" android:src="@drawable/shape_circle_222226" />
+            <ImageView android:id="@id/image_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="fitCenter" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginTop="6.0dp">
+            <TextView android:gravity="center" android:id="@id/text_title" android:text="" style="@style/font_color_regular" />
+            <ImageView android:id="@id/image_progress" android:visibility="gone" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@null" android:layout_marginStart="4.0dp" app:tint="@color/_f5b754" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:id="@id/view_disable" android:background="@color/control_disable" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

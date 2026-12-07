@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qjmotor.internation.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="@string/physical_key_title" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/connect_image" android:layout_width="220.0dp" android:layout_height="220.0dp" android:layout_marginTop="60.0dp" android:src="@null" android:scaleType="centerCrop" />
+    <TextView android:textSize="@dimen/font_pro" android:layout_gravity="center_horizontal" android:id="@id/ble_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp">
+        <TextView android:textColor="@color/font_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/enter_mac_address_tip" android:layout_weight="1.0" android:layout_marginStart="@dimen/common_marginHorizontal" />
+        <TextView android:textColor="@color/_f5b754" android:id="@id/image_example" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/example_diagram" android:paddingEnd="@dimen/common_marginHorizontal" />
+    </LinearLayout>
+    <com.motor.utillibrary.widget.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="64.0dp" android:layout_marginTop="40.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" android:paddingHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/com_region_bg" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+        <EditText android:textColorHint="@color/font_light" android:id="@id/edit_mac" android:hint="@string/input_mac_hint" style="@style/single_input" />
+    </com.motor.utillibrary.widget.CustomLinearLayout>
+    <View android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginBottom="10.0dp">
+        <Button android:id="@id/btn_add" android:text="@string/add_key" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/btn_selector" />
+    </LinearLayout>
+</LinearLayout>

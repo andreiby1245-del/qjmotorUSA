@@ -1,0 +1,75 @@
+.class public final Lcom/google/android/libraries/navigation/internal/kr/g;
+.super Ljava/lang/Object;
+.source "PG"
+
+
+# instance fields
+.field public final a:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final b:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final c:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final d:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final e:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final f:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final g:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final h:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final i:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final j:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final k:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final l:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final m:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final n:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+.field public final o:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;Lcom/google/android/libraries/navigation/internal/ald/a;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->a:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p2, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->b:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p3, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->c:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p4, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->d:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p5, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->e:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p6, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->f:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p7, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->g:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p8, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->h:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p9, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->i:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p10, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->j:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p11, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->k:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p12, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->l:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p13, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->m:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p14, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->n:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    iput-object p15, p0, Lcom/google/android/libraries/navigation/internal/kr/g;->o:Lcom/google/android/libraries/navigation/internal/ald/a;
+
+    return-void
+.end method

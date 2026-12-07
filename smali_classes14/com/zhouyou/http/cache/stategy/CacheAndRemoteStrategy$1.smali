@@ -1,0 +1,96 @@
+.class Lcom/zhouyou/http/cache/stategy/CacheAndRemoteStrategy$1;
+.super Ljava/lang/Object;
+.source "CacheAndRemoteStrategy.java"
+
+# interfaces
+.implements Lio/reactivex/rxjava3/functions/Predicate;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/zhouyou/http/cache/stategy/CacheAndRemoteStrategy;->execute(Lcom/zhouyou/http/cache/RxCache;Ljava/lang/String;JLio/reactivex/rxjava3/core/Observable;Ljava/lang/reflect/Type;)Lio/reactivex/rxjava3/core/Observable;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lio/reactivex/rxjava3/functions/Predicate<",
+        "Lcom/zhouyou/http/cache/model/CacheResult<",
+        "TT;>;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/zhouyou/http/cache/stategy/CacheAndRemoteStrategy;
+
+
+# direct methods
+.method constructor <init>(Lcom/zhouyou/http/cache/stategy/CacheAndRemoteStrategy;)V
+    .locals 0
+
+    .line 24
+    iput-object p1, p0, Lcom/zhouyou/http/cache/stategy/CacheAndRemoteStrategy$1;->this$0:Lcom/zhouyou/http/cache/stategy/CacheAndRemoteStrategy;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public test(Lcom/zhouyou/http/cache/model/CacheResult;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/zhouyou/http/cache/model/CacheResult<",
+            "TT;>;)Z"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    if-eqz p1, :cond_0
+
+    .line 27
+    iget-object p0, p1, Lcom/zhouyou/http/cache/model/CacheResult;->data:Ljava/lang/Object;
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public bridge synthetic test(Ljava/lang/Object;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Throwable;
+        }
+    .end annotation
+
+    .line 24
+    check-cast p1, Lcom/zhouyou/http/cache/model/CacheResult;
+
+    invoke-virtual {p0, p1}, Lcom/zhouyou/http/cache/stategy/CacheAndRemoteStrategy$1;->test(Lcom/zhouyou/http/cache/model/CacheResult;)Z
+
+    move-result p0
+
+    return p0
+.end method

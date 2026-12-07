@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.motor.utillibrary.widget.CustomRelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="74.0dp" android:layout_marginTop="55.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/dialog_bg" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+        <ImageView android:id="@id/dialog_notice_motor_msg_icon" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@null" android:layout_centerVertical="true" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+        <TextView android:textColor="@color/font_bold" android:id="@id/dialog_notice_motor_msg_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/dialog_notice_motor_msg_icon" android:layout_toEndOf="@id/dialog_notice_motor_msg_icon" />
+        <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_bold" android:gravity="center" android:id="@id/dialog_notice_motor_msg_btn" android:background="@drawable/shape_border_ffffff_radius_15" android:layout_width="60.0dp" android:layout_height="30.0dp" android:text="@string/dialog_notic_check" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/common_marginHorizontal" android:layout_alignParentEnd="true" />
+        <TextView android:textColor="@color/font_medium" android:ellipsize="end" android:id="@id/dialog_notice_motor_msg_context" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_below="@id/dialog_notice_motor_msg_title" android:layout_toStartOf="@id/dialog_notice_motor_msg_btn" android:layout_toEndOf="@id/dialog_notice_motor_msg_icon" />
+    </com.motor.utillibrary.widget.CustomRelativeLayout>
+</RelativeLayout>

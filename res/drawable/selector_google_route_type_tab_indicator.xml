@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_activated="true">
+        <layer-list>
+            <item android:left="-4.0dp" android:top="-4.0dp" android:right="-4.0dp">
+                <shape>
+                    <stroke android:width="3.0dp" android:color="@color/c_google_btn" />
+                    <solid android:color="@android:color/transparent" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_selected="true">
+        <layer-list>
+            <item android:left="-4.0dp" android:top="-4.0dp" android:right="-4.0dp">
+                <shape>
+                    <stroke android:width="3.0dp" android:color="@color/c_google_btn" />
+                    <solid android:color="@android:color/transparent" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+</selector>

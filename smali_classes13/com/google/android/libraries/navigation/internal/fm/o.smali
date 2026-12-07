@@ -1,0 +1,32 @@
+.class public final Lcom/google/android/libraries/navigation/internal/fm/o;
+.super Ljava/lang/Object;
+.source "PG"
+
+# interfaces
+.implements Lcom/google/android/libraries/navigation/internal/akl/f;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic a()Ljava/lang/Object;
+    .locals 1
+
+    new-instance p0, Lcom/google/android/apps/gmm/offline/routing/i;
+
+    invoke-direct {p0}, Lcom/google/android/apps/gmm/offline/routing/i;-><init>()V
+
+    new-instance v0, Lcom/google/android/libraries/navigation/internal/acb/bq;
+
+    invoke-direct {v0, p0}, Lcom/google/android/libraries/navigation/internal/acb/bq;-><init>(Ljava/lang/Object;)V
+
+    return-object v0
+.end method

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:background="@color/c_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_card" android:background="@drawable/selector_list_item_bg" android:layout_width="0.0dp" android:layout_height="68.0dp" android:layout_marginTop="12.0dp" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <View android:background="@drawable/theme_ivi_toc_img_member_texture" android:layout_width="0.0dp" android:layout_height="37.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+            <TextView android:textSize="@dimen/t_1" android:textColor="@color/c_t1" android:id="@id/tv_user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <ImageView android:layout_width="96.0dp" android:layout_height="68.0dp" android:src="@drawable/theme_ivi_toc_img_member_vip" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t2" android:gravity="center" android:id="@id/tv_plan" android:layout_width="wrap_content" android:layout_height="48.0dp" android:text="@string/current_plan" app:layout_constraintStart_toStartOf="@id/cl_card" app:layout_constraintTop_toBottomOf="@id/cl_card" />
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_content" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="@id/cl_card" app:layout_constraintStart_toStartOf="@id/cl_card" app:layout_constraintTop_toBottomOf="@id/tv_plan" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

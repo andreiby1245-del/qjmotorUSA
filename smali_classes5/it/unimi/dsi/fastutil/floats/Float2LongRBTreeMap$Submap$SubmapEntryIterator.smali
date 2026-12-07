@@ -1,0 +1,101 @@
+.class Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap$SubmapEntryIterator;
+.super Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap$SubmapIterator;
+.source "Float2LongRBTreeMap.java"
+
+# interfaces
+.implements Lit/unimi/dsi/fastutil/objects/ObjectListIterator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x2
+    name = "SubmapEntryIterator"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap$SubmapIterator;",
+        "Lit/unimi/dsi/fastutil/objects/ObjectListIterator<",
+        "Lit/unimi/dsi/fastutil/floats/Float2LongMap$Entry;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$1:Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap;
+
+
+# direct methods
+.method constructor <init>(Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap;)V
+    .locals 0
+
+    .line 1642
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap$SubmapEntryIterator;->this$1:Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap;
+
+    invoke-direct {p0, p1}, Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap$SubmapIterator;-><init>(Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap;)V
+
+    return-void
+.end method
+
+.method constructor <init>(Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap;F)V
+    .locals 0
+
+    .line 1645
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap$SubmapEntryIterator;->this$1:Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap;
+
+    .line 1646
+    invoke-direct {p0, p1, p2}, Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap$SubmapIterator;-><init>(Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap;F)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public next()Lit/unimi/dsi/fastutil/floats/Float2LongMap$Entry;
+    .locals 0
+
+    .line 1651
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap$SubmapEntryIterator;->nextEntry()Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Entry;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic next()Ljava/lang/Object;
+    .locals 0
+
+    .line 1641
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap$SubmapEntryIterator;->next()Lit/unimi/dsi/fastutil/floats/Float2LongMap$Entry;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public previous()Lit/unimi/dsi/fastutil/floats/Float2LongMap$Entry;
+    .locals 0
+
+    .line 1656
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap$SubmapEntryIterator;->previousEntry()Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Entry;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic previous()Ljava/lang/Object;
+    .locals 0
+
+    .line 1641
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/floats/Float2LongRBTreeMap$Submap$SubmapEntryIterator;->previous()Lit/unimi/dsi/fastutil/floats/Float2LongMap$Entry;
+
+    move-result-object p0
+
+    return-object p0
+.end method

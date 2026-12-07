@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/dialog_bg" app:cornerRadius="24.0dp" app:cornerType="rounderAll">
+        <ImageView android:layout_gravity="center_horizontal" android:layout_width="88.0dp" android:layout_height="88.0dp" android:layout_marginTop="30.0dp" android:src="@null" android:scaleType="centerCrop" />
+        <TextView android:textSize="@dimen/font_pro" android:textColor="@color/font_bold" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/club_quit_title" />
+        <com.motor.utillibrary.widget.CustomTextView android:textSize="@dimen/font_default" android:textColor="@color/font_regular" android:layout_gravity="center_horizontal" android:padding="@dimen/activity_horizontal_margin" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/common_marginHorizontal" android:minHeight="44.0dp" android:text="@string/club_quit_prompt" android:lineSpacingMultiplier="1.2" app:bgColor="@color/weight_bg" app:cornerRadius="12.0dp" app:cornerType="rounderAll" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+            <com.motor.utillibrary.widget.CustomTextView android:textSize="@dimen/font_default" android:textColor="@color/white" android:gravity="center" android:id="@id/dialog_notice_club_cancel" android:layout_width="match_parent" android:layout_height="52.0dp" android:text="@string/cancel" android:layout_weight="1.0" app:bgColor="@color/_323232" app:cornerRadius="26.0dp" app:cornerType="rounderAll" />
+            <Button android:id="@id/dialog_notice_club_sure" android:text="@string/sure" android:layout_weight="1.0" android:layout_marginStart="8.0dp" style="@style/btn_selector" />
+        </LinearLayout>
+    </com.motor.utillibrary.widget.CustomLinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="20.0dp" />
+</LinearLayout>

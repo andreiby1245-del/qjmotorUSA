@@ -1,0 +1,32 @@
+.class final Lcom/google/android/libraries/navigation/internal/acw/eh;
+.super Ljava/lang/Object;
+.source "PG"
+
+
+# static fields
+.field static final a:Lcom/google/android/libraries/navigation/internal/aiz/cr;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 1
+    sget-object v0, Lcom/google/android/libraries/navigation/internal/aiz/es;->e:Lcom/google/android/libraries/navigation/internal/aiz/es;
+
+    const/4 v1, 0x0
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    sget-object v2, Lcom/google/android/libraries/navigation/internal/aiz/es;->m:Lcom/google/android/libraries/navigation/internal/aiz/es;
+
+    new-instance v3, Lcom/google/android/libraries/navigation/internal/aiz/cr;
+
+    invoke-direct {v3, v0, v1, v2, v1}, Lcom/google/android/libraries/navigation/internal/aiz/cr;-><init>(Lcom/google/android/libraries/navigation/internal/aiz/es;Ljava/lang/Object;Lcom/google/android/libraries/navigation/internal/aiz/es;Ljava/lang/Object;)V
+
+    sput-object v3, Lcom/google/android/libraries/navigation/internal/acw/eh;->a:Lcom/google/android/libraries/navigation/internal/aiz/cr;
+
+    return-void
+.end method

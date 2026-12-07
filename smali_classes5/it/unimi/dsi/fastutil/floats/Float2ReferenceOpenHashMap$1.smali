@@ -1,0 +1,206 @@
+.class Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;
+.super Lit/unimi/dsi/fastutil/objects/AbstractReferenceCollection;
+.source "Float2ReferenceOpenHashMap.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;->values()Lit/unimi/dsi/fastutil/objects/ReferenceCollection;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lit/unimi/dsi/fastutil/objects/AbstractReferenceCollection<",
+        "TV;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+
+# direct methods
+.method constructor <init>(Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;)V
+    .locals 0
+
+    .line 1200
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+    invoke-direct {p0}, Lit/unimi/dsi/fastutil/objects/AbstractReferenceCollection;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public clear()V
+    .locals 0
+
+    .line 1230
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;->clear()V
+
+    return-void
+.end method
+
+.method public contains(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1225
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+    invoke-virtual {p0, p1}, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;->containsValue(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public forEach(Ljava/util/function/Consumer;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/function/Consumer<",
+            "-TV;>;)V"
+        }
+    .end annotation
+
+    .line 1214
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+    iget-boolean v0, v0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;->containsNullKey:Z
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;->value:[Ljava/lang/Object;
+
+    iget-object v1, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+    iget v1, v1, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;->n:I
+
+    aget-object v0, v0, v1
+
+    invoke-interface {p1, v0}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    .line 1215
+    :cond_0
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+    iget v0, v0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;->n:I
+
+    :goto_0
+    add-int/lit8 v1, v0, -0x1
+
+    if-eqz v0, :cond_2
+
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;->key:[F
+
+    aget v0, v0, v1
+
+    invoke-static {v0}, Ljava/lang/Float;->floatToIntBits(F)I
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;->value:[Ljava/lang/Object;
+
+    aget-object v0, v0, v1
+
+    invoke-interface {p1, v0}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    :cond_1
+    move v0, v1
+
+    goto :goto_0
+
+    :cond_2
+    return-void
+.end method
+
+.method public iterator()Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lit/unimi/dsi/fastutil/objects/ObjectIterator<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 1203
+    new-instance v0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$ValueIterator;
+
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+    invoke-direct {v0, p0}, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$ValueIterator;-><init>(Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic iterator()Ljava/util/Iterator;
+    .locals 0
+
+    .line 1200
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->iterator()Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public size()I
+    .locals 0
+
+    .line 1220
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+    iget p0, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;->size:I
+
+    return p0
+.end method
+
+.method public spliterator()Lit/unimi/dsi/fastutil/objects/ObjectSpliterator;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lit/unimi/dsi/fastutil/objects/ObjectSpliterator<",
+            "TV;>;"
+        }
+    .end annotation
+
+    .line 1208
+    new-instance v0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$ValueSpliterator;
+
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->this$0:Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;
+
+    invoke-direct {v0, p0}, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$ValueSpliterator;-><init>(Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap;)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic spliterator()Ljava/util/Spliterator;
+    .locals 0
+
+    .line 1200
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/floats/Float2ReferenceOpenHashMap$1;->spliterator()Lit/unimi/dsi/fastutil/objects/ObjectSpliterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method

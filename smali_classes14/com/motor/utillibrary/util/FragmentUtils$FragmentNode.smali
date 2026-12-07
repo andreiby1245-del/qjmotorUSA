@@ -1,0 +1,142 @@
+.class public Lcom/motor/utillibrary/util/FragmentUtils$FragmentNode;
+.super Ljava/lang/Object;
+.source "FragmentUtils.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/motor/utillibrary/util/FragmentUtils;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "FragmentNode"
+.end annotation
+
+
+# instance fields
+.field final fragment:Landroid/app/Fragment;
+
+.field final next:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/motor/utillibrary/util/FragmentUtils$FragmentNode;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Landroid/app/Fragment;Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/app/Fragment;",
+            "Ljava/util/List<",
+            "Lcom/motor/utillibrary/util/FragmentUtils$FragmentNode;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1853
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 1854
+    iput-object p1, p0, Lcom/motor/utillibrary/util/FragmentUtils$FragmentNode;->fragment:Landroid/app/Fragment;
+
+    .line 1855
+    iput-object p2, p0, Lcom/motor/utillibrary/util/FragmentUtils$FragmentNode;->next:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getFragment()Landroid/app/Fragment;
+    .locals 0
+
+    .line 1859
+    iget-object p0, p0, Lcom/motor/utillibrary/util/FragmentUtils$FragmentNode;->fragment:Landroid/app/Fragment;
+
+    return-object p0
+.end method
+
+.method public getNext()Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/motor/utillibrary/util/FragmentUtils$FragmentNode;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1863
+    iget-object p0, p0, Lcom/motor/utillibrary/util/FragmentUtils$FragmentNode;->next:Ljava/util/List;
+
+    return-object p0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1868
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v1, p0, Lcom/motor/utillibrary/util/FragmentUtils$FragmentNode;->fragment:Landroid/app/Fragment;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "->"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 1870
+    iget-object v1, p0, Lcom/motor/utillibrary/util/FragmentUtils$FragmentNode;->next:Ljava/util/List;
+
+    if-eqz v1, :cond_1
+
+    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object p0, p0, Lcom/motor/utillibrary/util/FragmentUtils$FragmentNode;->next:Ljava/util/List;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const-string p0, "no child"
+
+    :goto_1
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

@@ -1,0 +1,104 @@
+.class public interface abstract Lit/unimi/dsi/fastutil/objects/Reference2IntMap$Entry;
+.super Ljava/lang/Object;
+.source "Reference2IntMap.java"
+
+# interfaces
+.implements Ljava/util/Map$Entry;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lit/unimi/dsi/fastutil/objects/Reference2IntMap;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "Entry"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<K:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Ljava/util/Map$Entry<",
+        "TK;",
+        "Ljava/lang/Integer;",
+        ">;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract getIntValue()I
+.end method
+
+.method public getValue()Ljava/lang/Integer;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 721
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/objects/Reference2IntMap$Entry;->getIntValue()I
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic getValue()Ljava/lang/Object;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 698
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/objects/Reference2IntMap$Entry;->getValue()Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public abstract setValue(I)I
+.end method
+
+.method public setValue(Ljava/lang/Integer;)Ljava/lang/Integer;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 732
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lit/unimi/dsi/fastutil/objects/Reference2IntMap$Entry;->setValue(I)I
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic setValue(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 698
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-interface {p0, p1}, Lit/unimi/dsi/fastutil/objects/Reference2IntMap$Entry;->setValue(Ljava/lang/Integer;)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+.end method

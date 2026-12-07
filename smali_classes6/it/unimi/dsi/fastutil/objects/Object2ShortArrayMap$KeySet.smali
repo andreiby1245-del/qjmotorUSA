@@ -1,0 +1,281 @@
+.class final Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;
+.super Lit/unimi/dsi/fastutil/objects/AbstractObjectSet;
+.source "Object2ShortArrayMap.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x12
+    name = "KeySet"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet$KeySetSpliterator;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lit/unimi/dsi/fastutil/objects/AbstractObjectSet<",
+        "TK;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+
+# direct methods
+.method private constructor <init>(Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;)V
+    .locals 0
+
+    .line 396
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    invoke-direct {p0}, Lit/unimi/dsi/fastutil/objects/AbstractObjectSet;-><init>()V
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$1;)V
+    .locals 0
+
+    .line 396
+    invoke-direct {p0, p1}, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;-><init>(Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public clear()V
+    .locals 0
+
+    .line 508
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->clear()V
+
+    return-void
+.end method
+
+.method public contains(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 399
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    invoke-static {p0, p1}, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->access$000(Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;Ljava/lang/Object;)I
+
+    move-result p0
+
+    const/4 p1, -0x1
+
+    if-eq p0, p1, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public forEach(Ljava/util/function/Consumer;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/function/Consumer<",
+            "-TK;>;)V"
+        }
+    .end annotation
+
+    .line 496
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    iget v0, v0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->size:I
+
+    const/4 v1, 0x0
+
+    :goto_0
+    if-ge v1, v0, :cond_0
+
+    .line 497
+    iget-object v2, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    iget-object v2, v2, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->key:[Ljava/lang/Object;
+
+    aget-object v2, v2, v1
+
+    invoke-interface {p1, v2}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    return-void
+.end method
+
+.method public iterator()Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lit/unimi/dsi/fastutil/objects/ObjectIterator<",
+            "TK;>;"
+        }
+    .end annotation
+
+    .line 416
+    new-instance v0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet$1;
+
+    invoke-direct {v0, p0}, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet$1;-><init>(Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic iterator()Ljava/util/Iterator;
+    .locals 0
+
+    .line 396
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->iterator()Lit/unimi/dsi/fastutil/objects/ObjectIterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public remove(Ljava/lang/Object;)Z
+    .locals 5
+
+    .line 404
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    invoke-static {v0, p1}, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->access$000(Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;Ljava/lang/Object;)I
+
+    move-result p1
+
+    const/4 v0, -0x1
+
+    if-ne p1, v0, :cond_0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    .line 406
+    :cond_0
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    iget v0, v0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->size:I
+
+    sub-int/2addr v0, p1
+
+    const/4 v1, 0x1
+
+    sub-int/2addr v0, v1
+
+    .line 407
+    iget-object v2, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    iget-object v2, v2, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->key:[Ljava/lang/Object;
+
+    add-int/lit8 v3, p1, 0x1
+
+    iget-object v4, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    iget-object v4, v4, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->key:[Ljava/lang/Object;
+
+    invoke-static {v2, v3, v4, p1, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 408
+    iget-object v2, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    iget-object v2, v2, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->value:[S
+
+    iget-object v4, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    iget-object v4, v4, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->value:[S
+
+    invoke-static {v2, v3, v4, p1, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 409
+    iget-object p1, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    iget v0, p1, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->size:I
+
+    sub-int/2addr v0, v1
+
+    iput v0, p1, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->size:I
+
+    .line 410
+    iget-object p1, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    iget-object p1, p1, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->key:[Ljava/lang/Object;
+
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    iget p0, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->size:I
+
+    const/4 v0, 0x0
+
+    aput-object v0, p1, p0
+
+    return v1
+.end method
+
+.method public size()I
+    .locals 0
+
+    .line 503
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    iget p0, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->size:I
+
+    return p0
+.end method
+
+.method public spliterator()Lit/unimi/dsi/fastutil/objects/ObjectSpliterator;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lit/unimi/dsi/fastutil/objects/ObjectSpliterator<",
+            "TK;>;"
+        }
+    .end annotation
+
+    .line 489
+    new-instance v0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet$KeySetSpliterator;
+
+    iget-object v1, p0, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->this$0:Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;
+
+    iget v1, v1, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap;->size:I
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, p0, v2, v1}, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet$KeySetSpliterator;-><init>(Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;II)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic spliterator()Ljava/util/Spliterator;
+    .locals 0
+
+    .line 396
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/objects/Object2ShortArrayMap$KeySet;->spliterator()Lit/unimi/dsi/fastutil/objects/ObjectSpliterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method

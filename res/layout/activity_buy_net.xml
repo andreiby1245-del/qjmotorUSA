@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/page_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/background" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@null" android:scaleType="fitXY" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:id="@id/status_bar" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="0.0dp" />
+        <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_car_internet_title_ll" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="?actionBarSize">
+            <ImageView android:id="@id/title_return" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@null" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_marginStart="4.0dp" />
+            <TextView android:textSize="@dimen/font_pro" android:textStyle="bold" android:textColor="@color/font_white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/smart_service_title" android:layout_weight="1.0" android:layout_centerInParent="true" />
+            <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_white" android:id="@id/title_history" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/smart_purchase_list" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/common_marginHorizontal" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <com.youth.banner.Banner android:id="@id/banner" android:layout_width="match_parent" android:layout_height="140.0dp" android:layout_marginTop="8.0dp" app:banner_auto_loop="false" app:banner_infinite_loop="false" />
+        <com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="140.0dp" android:layout_weight="1.0" app:bgColor="@color/_262626" app:cornerRadius="12.0dp" app:cornerType="rounderTopAll">
+            <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/tab" android:layout_width="match_parent" android:layout_height="45.0dp" android:layout_marginTop="10.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" />
+            <View android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="1.0" />
+            <Button android:id="@id/pay" android:visibility="gone" android:layout_marginTop="8.0dp" android:text="@string/smart_service_pay" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/btn_selector" />
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_light" android:id="@id/policy" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="@dimen/common_marginVertical" android:text="@string/smart_membership_connent" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+        </com.motor.utillibrary.widget.CustomLinearLayout>
+    </LinearLayout>
+</RelativeLayout>
