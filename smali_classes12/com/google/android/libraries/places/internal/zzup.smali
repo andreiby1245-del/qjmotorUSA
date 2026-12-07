@@ -1,0 +1,14 @@
+.class final Lcom/google/android/libraries/places/internal/zzup;
+.super Ljava/lang/IllegalStateException;
+.source "com.google.android.libraries.places:places@@5.2.0"
+
+
+# direct methods
+.method constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method

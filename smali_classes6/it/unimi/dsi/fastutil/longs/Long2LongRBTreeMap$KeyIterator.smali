@@ -1,0 +1,74 @@
+.class final Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap$KeyIterator;
+.super Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap$TreeIterator;
+.source "Long2LongRBTreeMap.java"
+
+# interfaces
+.implements Lit/unimi/dsi/fastutil/longs/LongListIterator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x12
+    name = "KeyIterator"
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap;
+
+
+# direct methods
+.method public constructor <init>(Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap;)V
+    .locals 0
+
+    .line 1138
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap$KeyIterator;->this$0:Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap;
+
+    invoke-direct {p0, p1}, Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap$TreeIterator;-><init>(Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap;J)V
+    .locals 0
+
+    .line 1141
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap$KeyIterator;->this$0:Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap;
+
+    .line 1142
+    invoke-direct {p0, p1, p2, p3}, Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap$TreeIterator;-><init>(Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap;J)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public nextLong()J
+    .locals 2
+
+    .line 1147
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap$KeyIterator;->nextEntry()Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap$Entry;
+
+    move-result-object p0
+
+    iget-wide v0, p0, Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap$Entry;->key:J
+
+    return-wide v0
+.end method
+
+.method public previousLong()J
+    .locals 2
+
+    .line 1152
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap$KeyIterator;->previousEntry()Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap$Entry;
+
+    move-result-object p0
+
+    iget-wide v0, p0, Lit/unimi/dsi/fastutil/longs/Long2LongRBTreeMap$Entry;->key:J
+
+    return-wide v0
+.end method

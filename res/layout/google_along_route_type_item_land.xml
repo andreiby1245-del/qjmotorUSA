@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="80.0dp" android:layout_height="wrap_content" android:minWidth="55.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/bg_along_route_type_tile_land" android:paddingTop="8.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/iv_along_route_type_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="fitCenter" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/c_t1_google" android:ellipsize="end" android:gravity="center" android:id="@id/tv_along_route_type_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" />
+    </LinearLayout>
+</FrameLayout>

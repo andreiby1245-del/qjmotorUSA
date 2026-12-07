@@ -1,0 +1,53 @@
+.class Lnet/easyconn/carman/mirror/vm/VmFlowManager$VmFlowManagerHolder;
+.super Ljava/lang/Object;
+.source "VmFlowManager.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lnet/easyconn/carman/mirror/vm/VmFlowManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "VmFlowManagerHolder"
+.end annotation
+
+
+# static fields
+.field private static final INSTANCE:Lnet/easyconn/carman/mirror/vm/VmFlowManager;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 79
+    new-instance v0, Lnet/easyconn/carman/mirror/vm/VmFlowManager;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lnet/easyconn/carman/mirror/vm/VmFlowManager;-><init>(Lnet/easyconn/carman/mirror/vm/VmFlowManager$1;)V
+
+    sput-object v0, Lnet/easyconn/carman/mirror/vm/VmFlowManager$VmFlowManagerHolder;->INSTANCE:Lnet/easyconn/carman/mirror/vm/VmFlowManager;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 78
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method static synthetic access$000()Lnet/easyconn/carman/mirror/vm/VmFlowManager;
+    .locals 1
+
+    .line 78
+    sget-object v0, Lnet/easyconn/carman/mirror/vm/VmFlowManager$VmFlowManagerHolder;->INSTANCE:Lnet/easyconn/carman/mirror/vm/VmFlowManager;
+
+    return-object v0
+.end method

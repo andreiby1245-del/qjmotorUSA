@@ -1,0 +1,37 @@
+.class final Lcom/google/android/libraries/navigation/internal/oe/ab;
+.super Lcom/google/android/libraries/navigation/internal/oe/a;
+.source "PG"
+
+
+# instance fields
+.field private final f:Lcom/google/android/libraries/navigation/internal/nz/da;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/libraries/navigation/internal/nz/ct;Lcom/google/android/libraries/navigation/internal/nz/ch;Lcom/google/android/libraries/navigation/internal/nz/cu;[Ljava/lang/StackTraceElement;Lcom/google/android/libraries/navigation/internal/nz/da;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/google/android/libraries/navigation/internal/oe/a;-><init>(Lcom/google/android/libraries/navigation/internal/nz/ct;Lcom/google/android/libraries/navigation/internal/nz/ch;Lcom/google/android/libraries/navigation/internal/nz/cu;[Ljava/lang/StackTraceElement;)V
+
+    iput-object p5, p0, Lcom/google/android/libraries/navigation/internal/oe/ab;->f:Lcom/google/android/libraries/navigation/internal/nz/da;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method protected final e(Lcom/google/android/libraries/navigation/internal/nz/cp;)Ljava/lang/Object;
+    .locals 0
+    .annotation runtime Ljavax/annotation/Nullable;
+    .end annotation
+
+    .line 1
+    iget-object p0, p0, Lcom/google/android/libraries/navigation/internal/oe/ab;->f:Lcom/google/android/libraries/navigation/internal/nz/da;
+
+    invoke-interface {p0, p1}, Lcom/google/android/libraries/navigation/internal/nz/da;->a(Lcom/google/android/libraries/navigation/internal/nz/cp;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method

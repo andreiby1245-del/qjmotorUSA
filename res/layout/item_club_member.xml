@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/temp" android:layout_width="match_parent" android:layout_height="@dimen/common_marginVertical" />
+    <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/text_title" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="@string/club_controller" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="44.0dp">
+        <ImageView android:id="@id/image_head" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_avatar_default" android:scaleType="centerCrop" />
+        <TextView android:textStyle="bold" android:ellipsize="end" android:id="@id/text_name" android:singleLine="true" android:layout_marginStart="12.0dp" style="@style/font_color_bold" />
+    </LinearLayout>
+</LinearLayout>

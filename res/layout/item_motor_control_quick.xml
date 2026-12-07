@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/item_motor_control_quick_image" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="centerCrop" />
+    <TextView android:textSize="@dimen/font_small" android:id="@id/item_motor_control_quick_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+</LinearLayout>

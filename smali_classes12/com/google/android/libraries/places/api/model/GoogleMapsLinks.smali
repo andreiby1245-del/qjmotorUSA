@@ -1,0 +1,51 @@
+.class public abstract Lcom/google/android/libraries/places/api/model/GoogleMapsLinks;
+.super Ljava/lang/Object;
+.source "com.google.android.libraries.places:places@@5.2.0"
+
+# interfaces
+.implements Landroid/os/Parcelable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/android/libraries/places/api/model/GoogleMapsLinks$Builder;
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static builder()Lcom/google/android/libraries/places/api/model/GoogleMapsLinks$Builder;
+    .locals 1
+
+    new-instance v0, Lcom/google/android/libraries/places/api/model/zzap;
+
+    invoke-direct {v0}, Lcom/google/android/libraries/places/api/model/zzap;-><init>()V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public abstract getDirectionsUri()Landroid/net/Uri;
+.end method
+
+.method public abstract getPhotosUri()Landroid/net/Uri;
+.end method
+
+.method public abstract getPlaceUri()Landroid/net/Uri;
+.end method
+
+.method public abstract getReviewsUri()Landroid/net/Uri;
+.end method
+
+.method public abstract getWriteAReviewUri()Landroid/net/Uri;
+.end method

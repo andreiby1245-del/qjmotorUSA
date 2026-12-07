@@ -1,0 +1,97 @@
+.class public final Lcom/google/android/libraries/navigation/internal/aid/eu;
+.super Ljava/lang/Object;
+.source "PG"
+
+
+# static fields
+.field public static final enum a:I = 0x1
+
+.field public static final enum b:I = 0x2
+
+.field public static final enum c:I = 0x3
+
+.field public static final enum d:I = 0x4
+
+.field public static final enum e:I = 0x5
+
+.field public static final enum f:I = 0x6
+
+.field public static final enum g:I = 0x7
+
+.field public static final enum h:I = 0x8
+
+.field public static final enum i:I = 0x9
+
+.field public static final enum j:I = 0xa
+
+.field public static final enum k:I = 0xb
+
+.field private static final synthetic l:[I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 11
+
+    sget v0, Lcom/google/android/libraries/navigation/internal/aid/eu;->a:I
+
+    sget v1, Lcom/google/android/libraries/navigation/internal/aid/eu;->b:I
+
+    sget v2, Lcom/google/android/libraries/navigation/internal/aid/eu;->c:I
+
+    sget v3, Lcom/google/android/libraries/navigation/internal/aid/eu;->d:I
+
+    sget v4, Lcom/google/android/libraries/navigation/internal/aid/eu;->e:I
+
+    sget v5, Lcom/google/android/libraries/navigation/internal/aid/eu;->f:I
+
+    sget v6, Lcom/google/android/libraries/navigation/internal/aid/eu;->g:I
+
+    sget v7, Lcom/google/android/libraries/navigation/internal/aid/eu;->h:I
+
+    sget v8, Lcom/google/android/libraries/navigation/internal/aid/eu;->i:I
+
+    sget v9, Lcom/google/android/libraries/navigation/internal/aid/eu;->j:I
+
+    sget v10, Lcom/google/android/libraries/navigation/internal/aid/eu;->k:I
+
+    filled-new-array/range {v0 .. v10}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lcom/google/android/libraries/navigation/internal/aid/eu;->l:[I
+
+    return-void
+.end method
+
+.method public static values$ar$edu$3caecbda_0()[I
+    .locals 11
+
+    sget v0, Lcom/google/android/libraries/navigation/internal/aid/eu;->a:I
+
+    sget v1, Lcom/google/android/libraries/navigation/internal/aid/eu;->b:I
+
+    sget v2, Lcom/google/android/libraries/navigation/internal/aid/eu;->c:I
+
+    sget v3, Lcom/google/android/libraries/navigation/internal/aid/eu;->d:I
+
+    sget v4, Lcom/google/android/libraries/navigation/internal/aid/eu;->e:I
+
+    sget v5, Lcom/google/android/libraries/navigation/internal/aid/eu;->f:I
+
+    sget v6, Lcom/google/android/libraries/navigation/internal/aid/eu;->g:I
+
+    sget v7, Lcom/google/android/libraries/navigation/internal/aid/eu;->h:I
+
+    sget v8, Lcom/google/android/libraries/navigation/internal/aid/eu;->i:I
+
+    sget v9, Lcom/google/android/libraries/navigation/internal/aid/eu;->j:I
+
+    sget v10, Lcom/google/android/libraries/navigation/internal/aid/eu;->k:I
+
+    filled-new-array/range {v0 .. v10}, [I
+
+    move-result-object v0
+
+    return-object v0
+.end method

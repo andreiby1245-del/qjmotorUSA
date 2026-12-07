@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/widget_percent_ll" android:background="@drawable/shape_bg_2b2d33_radius" android:layout_width="match_parent" android:layout_height="128.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/widget_ele_percent_icon" android:layout_width="14.0dp" android:layout_height="14.0dp" android:layout_marginTop="16.0dp" android:src="@null" android:scaleType="centerCrop" android:layout_marginStart="@dimen/common_marginHorizontal" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/dump_energy" android:layout_below="@id/widget_ele_percent_icon" android:layout_marginStart="@dimen/common_marginHorizontal" />
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:src="@null" android:scaleType="centerInside" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true" />
+    <TextView android:textSize="24.0sp" android:id="@id/widget_ele_percent_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_marginEnd="16.0dp" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/widget_ele_percent_bar_rl" android:background="@drawable/shape_border_56636f_radius_4" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginBottom="20.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/common_marginHorizontal" android:layout_marginEnd="16.0dp" android:layout_toStartOf="@id/widget_ele_percent_text">
+        <ProgressBar android:id="@id/widget_ele_percent_bar" android:layout_width="match_parent" android:layout_height="match_parent" android:max="100" android:progressDrawable="@drawable/shape_ele_percent_normal" style="@android:style/Widget.ProgressBar.Horizontal" />
+    </LinearLayout>
+</RelativeLayout>

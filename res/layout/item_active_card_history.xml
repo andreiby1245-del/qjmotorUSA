@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="84.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@null" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="15.0dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_regular" android:id="@id/item_active_card_history_number" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textColor="@color/font_light" android:id="@id/item_active_card_history_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_below="@id/item_active_card_history_number" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:textColor="#42a674" android:layout_gravity="center_vertical" android:id="@id/item_active_card_history_result" android:layout_width="wrap_content" android:layout_height="wrap_content" /> ` ` </LinearLayout>

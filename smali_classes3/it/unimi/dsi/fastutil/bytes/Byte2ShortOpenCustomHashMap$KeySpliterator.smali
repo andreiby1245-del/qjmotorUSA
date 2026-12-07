@@ -1,0 +1,177 @@
+.class final Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;
+.super Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$MapSpliterator;
+.source "Byte2ShortOpenCustomHashMap.java"
+
+# interfaces
+.implements Lit/unimi/dsi/fastutil/bytes/ByteSpliterator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x12
+    name = "KeySpliterator"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$MapSpliterator<",
+        "Lit/unimi/dsi/fastutil/bytes/ByteConsumer;",
+        "Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;",
+        ">;",
+        "Lit/unimi/dsi/fastutil/bytes/ByteSpliterator;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final POST_SPLIT_CHARACTERISTICS:I = 0x101
+
+
+# instance fields
+.field final synthetic this$0:Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap;
+
+
+# direct methods
+.method constructor <init>(Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap;)V
+    .locals 0
+
+    .line 1170
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;->this$0:Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap;
+
+    invoke-direct {p0, p1}, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$MapSpliterator;-><init>(Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap;)V
+
+    return-void
+.end method
+
+.method constructor <init>(Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap;IIZZ)V
+    .locals 0
+
+    .line 1173
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;->this$0:Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap;
+
+    .line 1174
+    invoke-direct/range {p0 .. p5}, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$MapSpliterator;-><init>(Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap;IIZZ)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method final acceptOnIndex(Lit/unimi/dsi/fastutil/bytes/ByteConsumer;I)V
+    .locals 0
+
+    .line 1184
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;->this$0:Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap;
+
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap;->key:[B
+
+    aget-byte p0, p0, p2
+
+    invoke-interface {p1, p0}, Lit/unimi/dsi/fastutil/bytes/ByteConsumer;->accept(B)V
+
+    return-void
+.end method
+
+.method bridge synthetic acceptOnIndex(Ljava/lang/Object;I)V
+    .locals 0
+
+    .line 1167
+    check-cast p1, Lit/unimi/dsi/fastutil/bytes/ByteConsumer;
+
+    invoke-virtual {p0, p1, p2}, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;->acceptOnIndex(Lit/unimi/dsi/fastutil/bytes/ByteConsumer;I)V
+
+    return-void
+.end method
+
+.method public characteristics()I
+    .locals 0
+
+    .line 1179
+    iget-boolean p0, p0, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;->hasSplit:Z
+
+    if-eqz p0, :cond_0
+
+    const/16 p0, 0x101
+
+    return p0
+
+    :cond_0
+    const/16 p0, 0x141
+
+    return p0
+.end method
+
+.method final makeForSplit(IIZ)Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;
+    .locals 6
+
+    .line 1189
+    new-instance v0, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;
+
+    iget-object v1, p0, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;->this$0:Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap;
+
+    const/4 v5, 0x1
+
+    move v2, p1
+
+    move v3, p2
+
+    move v4, p3
+
+    invoke-direct/range {v0 .. v5}, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;-><init>(Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap;IIZZ)V
+
+    return-object v0
+.end method
+
+.method bridge synthetic makeForSplit(IIZ)Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$MapSpliterator;
+    .locals 0
+
+    .line 1167
+    invoke-virtual {p0, p1, p2, p3}, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;->makeForSplit(IIZ)Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$KeySpliterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic trySplit()Lit/unimi/dsi/fastutil/bytes/ByteSpliterator;
+    .locals 0
+
+    .line 1167
+    invoke-super {p0}, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$MapSpliterator;->trySplit()Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$MapSpliterator;
+
+    move-result-object p0
+
+    check-cast p0, Lit/unimi/dsi/fastutil/bytes/ByteSpliterator;
+
+    return-object p0
+.end method
+
+.method public bridge synthetic trySplit()Ljava/util/Spliterator$OfPrimitive;
+    .locals 0
+
+    .line 1167
+    invoke-super {p0}, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$MapSpliterator;->trySplit()Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$MapSpliterator;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/util/Spliterator$OfPrimitive;
+
+    return-object p0
+.end method
+
+.method public bridge synthetic trySplit()Ljava/util/Spliterator;
+    .locals 0
+
+    .line 1167
+    invoke-super {p0}, Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$MapSpliterator;->trySplit()Lit/unimi/dsi/fastutil/bytes/Byte2ShortOpenCustomHashMap$MapSpliterator;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/util/Spliterator;
+
+    return-object p0
+.end method

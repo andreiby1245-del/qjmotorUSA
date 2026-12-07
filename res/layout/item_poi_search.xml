@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/page_bg" android:layout_width="match_parent" android:layout_height="58.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <TextView android:textStyle="bold" android:id="@id/item_poi_search_title" style="@style/font_color_regular" />
+        <TextView android:id="@id/item_poi_search_content" android:layout_marginTop="@dimen/dp_4" style="@style/font_color_regular_small" />
+    </LinearLayout>
+    <ImageView android:id="@id/item_poi_search_box" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_center" android:background="@drawable/spotify_list_bg" android:layout_width="match_parent" android:layout_height="84.0dp" android:layout_marginTop="2.0dp" android:layout_marginBottom="2.0dp" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.view.RoundImageView android:id="@id/cover" android:layout_width="64.0dp" android:layout_height="64.0dp" android:layout_marginStart="9.0dp" app:radius="@dimen/r_2" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="10.0dp">
+        <TextView android:textSize="@dimen/t_1" android:textColor="@color/c_t1" android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="10.0dp" />
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t2" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/sub_title" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="10.0dp" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="right|center" android:id="@id/hasSub" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/theme_ivi_common_list_ic_enter" android:layout_marginEnd="16.0dp" />
+</LinearLayout>

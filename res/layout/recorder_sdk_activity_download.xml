@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.example.mylibrary.base.base.widget.RecorderTbTitleBar android:id="@id/title_bar" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_55" app:recorderTbLeftIcon="?recorderSdkIconLeft" app:recorderTbLeftIconHeight="@dimen/dp_24" app:recorderTbLeftIconWidth="@dimen/dp_24" app:recorderTbLineVisible="false" app:recorderTbTitle="@string/recorder_Sdk_layout_action_download" app:recorderTbTitleColor="?recorderSdktitleColor" app:recorderTbTitleSize="@dimen/sp_16" />
+    <TextView android:textSize="@dimen/sp_12" android:textColor="@color/recorder_sdk_red" android:gravity="center" android:layout_width="match_parent" android:layout_height="@dimen/dp_30" android:text="@string/recorder_Sdk_layout_downloading_tip" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

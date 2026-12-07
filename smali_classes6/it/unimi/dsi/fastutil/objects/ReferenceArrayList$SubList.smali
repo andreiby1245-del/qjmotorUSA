@@ -1,0 +1,308 @@
+.class Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;
+.super Lit/unimi/dsi/fastutil/objects/AbstractReferenceList$ReferenceRandomAccessSubList;
+.source "ReferenceArrayList.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x2
+    name = "SubList"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList$SubListIterator;,
+        Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList$SubListSpliterator;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lit/unimi/dsi/fastutil/objects/AbstractReferenceList$ReferenceRandomAccessSubList<",
+        "TK;>;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final serialVersionUID:J = -0x2c34327c29b70228L
+
+
+# instance fields
+.field final synthetic this$0:Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;
+
+
+# direct methods
+.method protected constructor <init>(Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;II)V
+    .locals 0
+
+    .line 485
+    iput-object p1, p0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->this$0:Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;
+
+    .line 486
+    invoke-direct {p0, p1, p2, p3}, Lit/unimi/dsi/fastutil/objects/AbstractReferenceList$ReferenceRandomAccessSubList;-><init>(Lit/unimi/dsi/fastutil/objects/ReferenceList;II)V
+
+    return-void
+.end method
+
+.method private getParentArray()[Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()[TK;"
+        }
+    .end annotation
+
+    .line 493
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->this$0:Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;
+
+    iget-object p0, p0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;->a:[Ljava/lang/Object;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method contentsEquals([Ljava/lang/Object;II)Z
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "([TK;II)Z"
+        }
+    .end annotation
+
+    .line 607
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->this$0:Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;->a:[Ljava/lang/Object;
+
+    const/4 v1, 0x1
+
+    if-ne v0, p1, :cond_0
+
+    iget v0, p0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->from:I
+
+    if-ne v0, p2, :cond_0
+
+    iget v0, p0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->to:I
+
+    if-ne v0, p3, :cond_0
+
+    return v1
+
+    :cond_0
+    sub-int/2addr p3, p2
+
+    .line 608
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->size()I
+
+    move-result v0
+
+    const/4 v2, 0x0
+
+    if-eq p3, v0, :cond_1
+
+    return v2
+
+    .line 611
+    :cond_1
+    iget p3, p0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->from:I
+
+    .line 617
+    :goto_0
+    iget v0, p0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->to:I
+
+    if-ge p3, v0, :cond_3
+
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->this$0:Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;->a:[Ljava/lang/Object;
+
+    add-int/lit8 v3, p3, 0x1
+
+    aget-object p3, v0, p3
+
+    add-int/lit8 v0, p2, 0x1
+
+    aget-object p2, p1, p2
+
+    if-eq p3, p2, :cond_2
+
+    return v2
+
+    :cond_2
+    move p2, v0
+
+    move p3, v3
+
+    goto :goto_0
+
+    :cond_3
+    return v1
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    if-ne p1, p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    if-nez p1, :cond_1
+
+    return v0
+
+    .line 625
+    :cond_1
+    instance-of v1, p1, Ljava/util/List;
+
+    if-nez v1, :cond_2
+
+    return v0
+
+    .line 626
+    :cond_2
+    instance-of v1, p1, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;
+
+    if-eqz v1, :cond_3
+
+    .line 628
+    check-cast p1, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;
+
+    .line 629
+    iget-object v1, p1, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;->a:[Ljava/lang/Object;
+
+    invoke-virtual {p1}, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;->size()I
+
+    move-result p1
+
+    invoke-virtual {p0, v1, v0, p1}, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->contentsEquals([Ljava/lang/Object;II)Z
+
+    move-result p0
+
+    return p0
+
+    .line 631
+    :cond_3
+    instance-of v0, p1, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;
+
+    if-eqz v0, :cond_4
+
+    .line 633
+    check-cast p1, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;
+
+    .line 634
+    invoke-direct {p1}, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->getParentArray()[Ljava/lang/Object;
+
+    move-result-object v0
+
+    iget v1, p1, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->from:I
+
+    iget p1, p1, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->to:I
+
+    invoke-virtual {p0, v0, v1, p1}, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->contentsEquals([Ljava/lang/Object;II)Z
+
+    move-result p0
+
+    return p0
+
+    .line 636
+    :cond_4
+    invoke-super {p0, p1}, Lit/unimi/dsi/fastutil/objects/AbstractReferenceList$ReferenceRandomAccessSubList;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public get(I)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I)TK;"
+        }
+    .end annotation
+
+    .line 498
+    invoke-virtual {p0, p1}, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->ensureRestrictedIndex(I)V
+
+    .line 499
+    iget-object v0, p0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->this$0:Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;
+
+    iget-object v0, v0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList;->a:[Ljava/lang/Object;
+
+    iget p0, p0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->from:I
+
+    add-int/2addr p1, p0
+
+    aget-object p0, v0, p1
+
+    return-object p0
+.end method
+
+.method public listIterator(I)Lit/unimi/dsi/fastutil/objects/ObjectListIterator;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I)",
+            "Lit/unimi/dsi/fastutil/objects/ObjectListIterator<",
+            "TK;>;"
+        }
+    .end annotation
+
+    .line 557
+    new-instance v0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList$SubListIterator;
+
+    invoke-direct {v0, p0, p1}, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList$SubListIterator;-><init>(Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;I)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic listIterator(I)Ljava/util/ListIterator;
+    .locals 0
+
+    .line 482
+    invoke-virtual {p0, p1}, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->listIterator(I)Lit/unimi/dsi/fastutil/objects/ObjectListIterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public spliterator()Lit/unimi/dsi/fastutil/objects/ObjectSpliterator;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lit/unimi/dsi/fastutil/objects/ObjectSpliterator<",
+            "TK;>;"
+        }
+    .end annotation
+
+    .line 603
+    new-instance v0, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList$SubListSpliterator;
+
+    invoke-direct {v0, p0}, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList$SubListSpliterator;-><init>(Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic spliterator()Ljava/util/Spliterator;
+    .locals 0
+
+    .line 482
+    invoke-virtual {p0}, Lit/unimi/dsi/fastutil/objects/ReferenceArrayList$SubList;->spliterator()Lit/unimi/dsi/fastutil/objects/ObjectSpliterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method

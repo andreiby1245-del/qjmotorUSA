@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qjmotor.internation.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="@string/track_preview" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/map_track_detail_tip" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textSize="@dimen/font_small" android:id="@id/nickname" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="68.0dp" android:text="Ben Stephone" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/avatar" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginBottom="8.0dp" android:src="@drawable/ic_avatar_default" android:scaleType="centerCrop" app:layout_constraintBottom_toTopOf="@id/nickname" app:layout_constraintLeft_toLeftOf="@id/nickname" app:layout_constraintRight_toRightOf="@id/nickname" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/nickname" app:layout_constraintStart_toStartOf="parent">
+            <TextView android:textSize="40.0dp" android:id="@id/distance" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="26.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="km" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/track_data" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/nickname">
+            <com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:padding="10.0dp" android:layout_width="0.0dp" android:layout_height="105.0dp" android:layout_weight="1.0" app:bgColor="@color/_333333" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+                <ImageView android:layout_gravity="end" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@null" android:scaleType="centerCrop" />
+                <TextView android:textSize="@dimen/font_pro" android:id="@id/track_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+                <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="骑行时长" />
+            </com.motor.utillibrary.widget.CustomLinearLayout>
+            <com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:padding="10.0dp" android:layout_width="0.0dp" android:layout_height="105.0dp" android:layout_weight="1.0" android:layout_marginStart="10.0dp" app:bgColor="@color/_333333" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+                <ImageView android:layout_gravity="end" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@null" android:scaleType="centerCrop" />
+                <TextView android:textSize="@dimen/font_pro" android:id="@id/track_average_speed" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+                <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="均速(km/h)" />
+            </com.motor.utillibrary.widget.CustomLinearLayout>
+            <com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:padding="10.0dp" android:layout_width="0.0dp" android:layout_height="105.0dp" android:layout_weight="1.0" android:layout_marginStart="10.0dp" app:bgColor="@color/_333333" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+                <ImageView android:layout_gravity="end" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@null" android:scaleType="centerCrop" />
+                <TextView android:textSize="@dimen/font_pro" android:id="@id/track_max_speed" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+                <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="最高时速(km/h)" />
+            </com.motor.utillibrary.widget.CustomLinearLayout>
+        </LinearLayout>
+        <Button android:id="@id/merge" android:text="@string/merge_track" android:layout_marginVertical="20.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/track_data" style="@style/btn_selector" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

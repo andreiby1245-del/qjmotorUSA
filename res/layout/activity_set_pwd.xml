@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qjmotor.internation.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title=" " />
+    <TextView android:textSize="22.0sp" android:textColor="@color/font_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:text="@string/set_new_pwd" android:layout_marginStart="30.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:layout_marginHorizontal="30.0dp">
+        <EditText android:id="@id/edit_pwd" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="@string/login_email_pwd" android:maxLength="20" android:layout_weight="1.0" android:inputType="textPassword" android:paddingVertical="12.0dp" style="@style/single_input" />
+        <ImageView android:id="@id/pwd_eye" android:layout_width="40.0dp" android:layout_height="match_parent" android:src="@null" android:scaleType="centerInside" />
+    </LinearLayout>
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginHorizontal="30.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:layout_marginHorizontal="30.0dp">
+        <EditText android:id="@id/edit_pwd_again" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="@string/login_enter_pwd_again" android:maxLength="20" android:layout_weight="1.0" android:inputType="textPassword" android:paddingVertical="12.0dp" style="@style/single_input" />
+        <ImageView android:id="@id/pwd_eye_again" android:layout_width="40.0dp" android:layout_height="match_parent" android:src="@null" android:scaleType="centerInside" />
+    </LinearLayout>
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginHorizontal="30.0dp" />
+    <TextView android:textSize="@dimen/font_small" android:id="@id/pwd_again_tips_text" android:background="@null" android:paddingTop="12.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/ac_register_password_diff" android:paddingStart="8.0dp" android:layout_marginHorizontal="30.0dp" />
+    <TextView android:layout_marginTop="12.0dp" android:text="@string/ac_register_password_rule" android:layout_marginStart="30.0dp" style="@style/font_color_light_small" />
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <Button android:enabled="false" android:id="@id/btn_change" android:layout_marginBottom="95.0dp" android:text="@string/change_pwd" android:layout_marginHorizontal="30.0dp" style="@style/btn_selector" />
+</LinearLayout>

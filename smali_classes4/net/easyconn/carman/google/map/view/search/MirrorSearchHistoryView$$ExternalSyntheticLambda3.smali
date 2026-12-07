@@ -1,0 +1,44 @@
+.class public final synthetic Lnet/easyconn/carman/google/map/view/search/MirrorSearchHistoryView$$ExternalSyntheticLambda3;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# instance fields
+.field public final synthetic f$0:Lnet/easyconn/carman/google/map/view/search/MirrorSearchHistoryView;
+
+.field public final synthetic f$1:Lnet/easyconn/carman/google/map/enter/StoragePoiInfo;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lnet/easyconn/carman/google/map/view/search/MirrorSearchHistoryView;Lnet/easyconn/carman/google/map/enter/StoragePoiInfo;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lnet/easyconn/carman/google/map/view/search/MirrorSearchHistoryView$$ExternalSyntheticLambda3;->f$0:Lnet/easyconn/carman/google/map/view/search/MirrorSearchHistoryView;
+
+    iput-object p2, p0, Lnet/easyconn/carman/google/map/view/search/MirrorSearchHistoryView$$ExternalSyntheticLambda3;->f$1:Lnet/easyconn/carman/google/map/enter/StoragePoiInfo;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lnet/easyconn/carman/google/map/view/search/MirrorSearchHistoryView$$ExternalSyntheticLambda3;->f$0:Lnet/easyconn/carman/google/map/view/search/MirrorSearchHistoryView;
+
+    iget-object p0, p0, Lnet/easyconn/carman/google/map/view/search/MirrorSearchHistoryView$$ExternalSyntheticLambda3;->f$1:Lnet/easyconn/carman/google/map/enter/StoragePoiInfo;
+
+    invoke-static {v0, p0}, Lnet/easyconn/carman/google/map/view/search/MirrorSearchHistoryView;->$r8$lambda$V8wgHqbFuxB81byHaTmkDpmy_p8(Lnet/easyconn/carman/google/map/view/search/MirrorSearchHistoryView;Lnet/easyconn/carman/google/map/enter/StoragePoiInfo;)Lkotlin/Unit;
+
+    move-result-object p0
+
+    return-object p0
+.end method

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qjmotor.internation.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="@string/modify_pwd" />
+    <TextView android:textSize="22.0sp" android:textColor="@color/font_medium" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="@string/set_new_pwd" android:layout_marginStart="@dimen/common_marginHorizontal" />
+    <TextView android:id="@id/title_tip" android:layout_marginTop="20.0dp" android:text="@string/ac_modify_pwd_send_email_tip" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_light" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <EditText android:textColor="@color/font_regular" android:textColorHint="@color/edit_hint" android:gravity="center_vertical" android:id="@id/edit_code" android:background="@null" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="@string/login_enter_code" android:lines="1" android:layout_weight="1.0" android:inputType="text" android:paddingVertical="12.0dp" />
+        <TextView android:textColor="@color/_cc9666" android:id="@id/edit_code_send" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/get_verification_code" />
+    </LinearLayout>
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+    <TextView android:textSize="@dimen/font_small" android:id="@id/edit_code_err_text" android:background="@null" android:paddingTop="13.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:paddingStart="8.0dp" android:layout_marginHorizontal="20.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <EditText android:textColor="@color/font_regular" android:textColorHint="@color/edit_hint" android:gravity="center_vertical" android:id="@id/edit_pwd" android:background="@null" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="@string/login_enter_new_pwd" android:lines="1" android:layout_weight="1.0" android:inputType="textPassword" android:paddingVertical="12.0dp" />
+        <ImageView android:id="@id/pwd_eye" android:layout_width="40.0dp" android:layout_height="match_parent" android:src="@null" android:scaleType="centerInside" />
+    </LinearLayout>
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <EditText android:textColor="@color/font_regular" android:textColorHint="@color/edit_hint" android:gravity="center_vertical" android:id="@id/edit_pwd_again" android:background="@null" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="@string/login_enter_pwd_again" android:lines="1" android:layout_weight="1.0" android:inputType="textPassword" android:paddingVertical="12.0dp" />
+        <ImageView android:id="@id/pwd_eye_again" android:layout_width="40.0dp" android:layout_height="match_parent" android:src="@null" android:scaleType="centerInside" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/font_small" android:id="@id/pwd_again_tips_text" android:background="@null" android:paddingTop="12.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/ac_register_password_diff" android:paddingStart="8.0dp" android:layout_marginHorizontal="30.0dp" />
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+    <TextView android:layout_marginTop="12.0dp" android:text="@string/ac_register_password_rule" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/font_color_light_small" />
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <Button android:enabled="false" android:id="@id/btn_save" android:layout_marginBottom="46.0dp" android:text="@string/save" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/btn_selector" />
+</LinearLayout>

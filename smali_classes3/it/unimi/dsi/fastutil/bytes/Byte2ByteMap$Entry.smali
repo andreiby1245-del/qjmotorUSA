@@ -1,0 +1,134 @@
+.class public interface abstract Lit/unimi/dsi/fastutil/bytes/Byte2ByteMap$Entry;
+.super Ljava/lang/Object;
+.source "Byte2ByteMap.java"
+
+# interfaces
+.implements Ljava/util/Map$Entry;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lit/unimi/dsi/fastutil/bytes/Byte2ByteMap;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "Entry"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ljava/util/Map$Entry<",
+        "Ljava/lang/Byte;",
+        "Ljava/lang/Byte;",
+        ">;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract getByteKey()B
+.end method
+
+.method public abstract getByteValue()B
+.end method
+
+.method public getKey()Ljava/lang/Byte;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 762
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/bytes/Byte2ByteMap$Entry;->getByteKey()B
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic getKey()Ljava/lang/Object;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 746
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/bytes/Byte2ByteMap$Entry;->getKey()Ljava/lang/Byte;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getValue()Ljava/lang/Byte;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 787
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/bytes/Byte2ByteMap$Entry;->getByteValue()B
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic getValue()Ljava/lang/Object;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 746
+    invoke-interface {p0}, Lit/unimi/dsi/fastutil/bytes/Byte2ByteMap$Entry;->getValue()Ljava/lang/Byte;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public abstract setValue(B)B
+.end method
+
+.method public setValue(Ljava/lang/Byte;)Ljava/lang/Byte;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 798
+    invoke-virtual {p1}, Ljava/lang/Byte;->byteValue()B
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lit/unimi/dsi/fastutil/bytes/Byte2ByteMap$Entry;->setValue(B)B
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic setValue(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 746
+    check-cast p1, Ljava/lang/Byte;
+
+    invoke-interface {p0, p1}, Lit/unimi/dsi/fastutil/bytes/Byte2ByteMap$Entry;->setValue(Ljava/lang/Byte;)Ljava/lang/Byte;
+
+    move-result-object p0
+
+    return-object p0
+.end method

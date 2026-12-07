@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:map="http://schemas.android.com/apk/res-auto">
+    <com.qjmotor.internation.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" map:center_title="@string/map_vehicle_location_title" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.fragment.app.FragmentContainerView android:name="com.google.android.gms.maps.SupportMapFragment" android:id="@id/map" android:layout_width="match_parent" android:layout_height="match_parent" map:cameraZoom="13.0" />
+        <com.motor.utillibrary.widget.CustomLinearLayout android:orientation="vertical" android:id="@id/ll_bottom" android:padding="@dimen/common_marginHorizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" map:bgColor="@color/_1D1D20" map:cornerRadius="24.0dp" map:cornerType="rounderTopAll" map:layout_constraintBottom_toBottomOf="parent">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_max" android:text="@string/my_motor" style="@style/font_color_regular_big" />
+            </LinearLayout>
+            <TextView android:textColor="@color/font_regular" android:id="@id/text_address" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_light" android:id="@id/text_update_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+            <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+                <com.motor.utillibrary.widget.CustomTextView android:textColor="@color/font_medium" android:gravity="center" android:id="@id/btn_find" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/map_vehicle_location_findvehicle" android:layout_marginEnd="12.0dp" android:paddingHorizontal="24.0dp" map:bgColor="@color/_323232" map:cornerRadius="24.0dp" map:cornerType="rounderAll" />
+                <Button android:textSize="@dimen/font_default" android:id="@id/btn_navigate" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="@string/map_vehicle_location_navigate" android:paddingHorizontal="24.0dp" style="@style/btn_selector" />
+            </LinearLayout>
+        </com.motor.utillibrary.widget.CustomLinearLayout>
+        <ImageView android:id="@id/image_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:src="@null" map:layout_constraintBottom_toTopOf="@id/ll_bottom" map:layout_constraintRight_toRightOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

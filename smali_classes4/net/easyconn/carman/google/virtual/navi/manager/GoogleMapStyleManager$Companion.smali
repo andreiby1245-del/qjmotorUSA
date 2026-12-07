@@ -1,0 +1,113 @@
+.class public final Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager$Companion;
+.super Ljava/lang/Object;
+.source "GoogleMapStyleManager.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nGoogleMapStyleManager.kt\nKotlin\n*S Kotlin\n*F\n+ 1 GoogleMapStyleManager.kt\nnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager$Companion\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,77:1\n1#2:78\n*E\n"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0008\u0086\u0003\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u0008\u0010\u0006\u001a\u00020\u0005H\u0007R\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u0005X\u0082\u000e\u00a2\u0006\u0002\n\u0000\u00a8\u0006\u0007"
+    }
+    d2 = {
+        "Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager$Companion;",
+        "",
+        "<init>",
+        "()V",
+        "instance",
+        "Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager;",
+        "getInstance",
+        "module_google_virtual_navi_release"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x3,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 27
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    invoke-direct {p0}, Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager$Companion;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getInstance()Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager;
+    .locals 2
+    .annotation runtime Lkotlin/jvm/JvmStatic;
+    .end annotation
+
+    .line 37
+    invoke-static {}, Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager;->access$getInstance$cp()Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager;
+
+    move-result-object v0
+
+    if-nez v0, :cond_1
+
+    monitor-enter p0
+
+    .line 38
+    :try_start_0
+    invoke-static {}, Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager;->access$getInstance$cp()Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    sget-object v1, Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager;->Companion:Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager$Companion;
+
+    invoke-static {v0}, Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager;->access$setInstance$cp(Lnet/easyconn/carman/google/virtual/navi/manager/GoogleMapStyleManager;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 37
+    :cond_0
+    monitor-exit p0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit p0
+
+    throw v0
+
+    :cond_1
+    return-object v0
+.end method

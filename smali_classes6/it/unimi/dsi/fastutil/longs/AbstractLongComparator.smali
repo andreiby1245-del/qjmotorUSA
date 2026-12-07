@@ -1,0 +1,27 @@
+.class public abstract Lit/unimi/dsi/fastutil/longs/AbstractLongComparator;
+.super Ljava/lang/Object;
+.source "AbstractLongComparator.java"
+
+# interfaces
+.implements Lit/unimi/dsi/fastutil/longs/LongComparator;
+.implements Ljava/io/Serializable;
+
+
+# annotations
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+
+# static fields
+.field private static final serialVersionUID:J
+
+
+# direct methods
+.method protected constructor <init>()V
+    .locals 0
+
+    .line 30
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
